@@ -1,264 +1,4 @@
 {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04NWtmZHo3MkNaWFJ3X0w1UmtSOUxjZ3dWVkRoZFcwOFliUnM4cmx4UldQVm1IZl8zcm5SMm44SG1FY3JVaWtiUWZuYjlNcHB1d0pfLTRVZF8?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "青安幫到誰2青安20推房價1核貸戶年收入逾400萬元"
-  },
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWM5VnJndFRablNqWXJINWZQVFNRRkFHV1AzSzNEZ1N2Sy1xbWZKcGp3ZzdVQ3JMRHlBMmNvS1VFeUJSMTJybGI3Z3Bhd3JUYkwwaERjMEIxcEdSVDBWb3J0cHBWYS15NnpHM0ljNWNfRVRkem9KZVpaNUtWbFdxaENXWGNuY2c?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "全球實質房價連跌16季創2008年來最長頹勢"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zdTA0cUN0bUI4T1JCUFFLeEFzMTZxMjlIQWVkMDB0alNBeFZyUWI5TGJvbDZWY2NSaFJqeXRMQXBzSUtVWkllYjA1ZnlhbEdHQ1E?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "台南10月房價持穩盤整交易略緩新市區價跌量增"
-  },
-  "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNTNnOUhlZHdRMnM5cEVuYkJKZUtPaHFEN0xUdlBnN1lVeU1lX0FwcVJTTTNPdkpZM1M5QUlkRGRSRzRXaVZldjBybjZ5LXdKeWlta3FFNGtHcXVZV1R1bVpOeUNERjlwc2N3LW5Ca3B3T1hHRTlzWnhKWGx3SHg4ZUc4SzJJWTBJRDBTeDJLMTdDQXlvalVrT19OakpFOVVNUjBlNjlyOVpwRGt1TnhJU1ltQnduNXo3OWR4THBHVzdtakgzX09ZVkxkcG5ZTDNndE5PX1V1M0RvaklwemhmT3pBOHR5S2s0ZVl0MWlVd2xFSnhrSVFiUGU1YWRFY0tmTmZaenFHTUowX0Zv?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "高雄市觀光旅館平均房價今年漲305元"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nX0xyNW5CVzRINlFobDl5bG5jWEZBdzdnYmdQYVBacU9qODdseXlabldYbmdvTFY1Y083bHd5bkR2clF5ZU5ISGozdHQ0OTZxaVdlWWNGeWFiMUM2aWMw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "房市冷到房仲兼差做長照開uber央行鬆綁仍卡房貸苦日子何時結束"
-  },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rWDhYNjN1NzljbTV3c3ZLV1ptdnBPdXdqelpNSE1hUjl1R2RIVEhEbEk2a3hvbmNrNXBGckItcHBMV2hIbjkzYjBPMjdnZWFJSGZkUDJfVmRENG8temxtT09DN2t1SUk?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "房市復甦力道呈現分化"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlRYcG1lUnlWR21UX0RRWmFXMDNwQUh2c3FnYnZWTktLSnIwTko3QS1tYmhYR1V3VnVTSHhldHItRzFjM3ZxdjhrbVJSZ3M0TENnRVVOemdMdVh0Z01lYVQ4aHRoeVIxWFBBOGtJNDNaWHJhNjRHWVg0TXhSTEdyZ0RDRkZKWWdX?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "台中房市推案金額腰斬豪宅線提高至5000萬元四大高總價住宅生活圈受關注"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POUJOTE1MS0xiZGVyb1VRMjJWcjY5NGIwU05CRjNLUTBhejBWMlFiX3ZUQkE2bXNyS3FUTjRiOERJeWdHdEMtR0c1djc4OExuTjNnQzJvQzFZWDd0LUM4?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "陸穩房市再出招多地祭購屋補貼房貸優惠力拚明年止穩"
-  },
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yZGpWY1lvVG1uWXJlc2RGQm9tQnh3V1hqeER6RXFPLU1LdjZNZ3E5VWNlcUVaSFNXMFR3TXA3QndROGtkVWNsa1hOR0JXaHRmNFVsVFJn0gFWQVVfeXFMT2tMMG5BZWRpaVM2RnR6SjJCWVpnT3g1Ymt2RWd0UktNcVRHbXhObnM0QjNVTHBVRjVqWXVGYlprc29YSGEzaUw4UzIzSjhDS3V0Z3pGWGc?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "不動產開發公會30日辦發布會台中房市明年推案將回溫"
-  },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2NrX2I1aGVueVR0b2Ewd0pfQUUyNllmNU9neXcwbFlOOFV3V0ZFQzNqZmdRYTB1alNId2NHT3hFX3pMb0JaOHZCMW9CWTBWVl9Wbmo4MFFnd2I0TGxNSVRNc0s5b3BtRW5RNGZ4SlhIdEJjVUs0ZDhoRXZUV2IxR3EyNzFjdGowaVJXVFZEc1I0NGtVcHltcnRHQlc1YkpyaEUzaXp6OEdYVDNsRVIzcDFyYWxpaDI2Nk5tMw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "房市管制鬆綁買房成本卻再增房仲估首購利率恐破285第二戶突破3"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PR1lKNU1jWi10RmQySThCNDZKYzdaN0NjTnZTMnQ0VWd5MlNwQjc4Q0tFeHFvZzktdGZtdV9qazR2VnZIMElzS2YwbnhHMzN2R2c?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "臺南房市冷熱兩樣情新市交易量年增309"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM09aQ1dBV0txVWh4Rm9wWE9Rb1NlbzJwUVUwZGNuanc5LWFmNEhUWXBxV0xFWkd0eVVDMldhREJENGo1RGdxeTdsMjNXWFJsaG9CcU5hVWVUMUd3X0YtU000akVGQkUxWU9TTFlzaTBhSEFwc2hEZHB0WkpwRXNsdXJXQ0RVbDFF?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "房市有寒冬專業不該有淡季專家景氣會循環客戶信任需要長期累積"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampUYXZMdi1BMHZMb1gxYTIwbnZ5SHg1RGhzTkZtWmdJLTFfdUw2SXRxMXpLelBUQTBUczdaY0NVemxHckg4WF9QR09vVFZ3QkxzeTVKWGszdEljR2lMd1lxNV9RVXdXMXpDSmE2bmR5V2lYUEQ5dlJVTF9ZMVdpSzNfREItSWs2?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "央行鬆綁也救不了交屋潮未來3年最多27萬戶新屋完工房市賣壓考驗才要開始"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hTmNmazVRem1FZDBYNS11QVFCdktsT1Y0QmhZNVFKR3ZuYkFfYUZRNkZJUHpHMnRtbWtGNVh6eEQ4ak1KVGVpUzB3RGZmZkxiZHc?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "2027房市迎轉機豪宅門檻調高千萬雙北換屋市場可望受惠"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa05PVzRlUTZKV0tlelRtdTNmaHR2cGVxLWczazNxUlFVX0pzNVpfM3A5b2xOa0NOOW54N2dMb2F1WTNnaWw1VHExM2ViZF9IWXpXZFdLUl9HYUthS1g5RlFMQnFlVFMxTGxjckFPYU9WSWJIZkdGQjNDclNKR290cmt4YzlqZUZD?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "同樣買40坪住宅總價可能差640萬元土城新案與中古社區坪效大比較"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VSzB5bndQRWtiLUphaUpPN1VjZ050Z21zWTJLMTZ3Yzd4eUxNeE1sM0dRYi1sdXl5YnFrWUo4Z3hFN0t4ZTBVM0xRUGtTOE4zWVNlZjRMaUxiV0RDMzNKT3NQUEN4eDBTS3l30gFwQVVfeXFMTXNvZDF1TlhjM2xjTkh3R0NERUg4azRfXzZDZVRzVU9sQllobDZhU1RacUZmaUZKVF8wb1hmQXd2Sl9nRVRjbktEekQwak5VVUlmc21aa3BRY05oRkd3RzZJSEdndXNaX29HaUx5TTY5OA?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "三重捷運宅頂樓成交12億元每坪117萬元創新高買房別只看實登"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FZS1SaHMyMFRhOG1NZVRCdkk2SFEzMUJJa19iZkptVDJmaENpdkRqQ1Q4cGs1aUM0c0lXblh6UHhzOC1KTFozOF9XNG9JLUlIMEE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "八里3字頭房價值得買嗎總價中位數比五股低330萬房仲揭通勤取捨"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2E3akxRV0ZWbVpYUWFYSjBMc2RYTjJRcWxZRTF4N3gzTWk3X2FBLXBVVTQ0ZUR1ZHRrV1IwbnA5a1B1ZFh0dnd0OUNHVnlGWEtKUmo4WkFLTVlSWEJscVJSRW1DLUJCazljQ3c3UE9VQVFad2YxZ3NYV0VOVlpzQ1dGV1d1U3Bx?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "防預售屋工程停擺台灣金聯攜手第一銀行每案最高提供3億元續建資金承諾"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSjEyQ1RwR0J6MG1fQXlUV3BZTW9TdUZRcTUxcl9zLXRTNHk1UENfVVdhNU84V1NEOFIyQllVQU1aSHEyTGRrS3ZmWkdrTUXSAU5BVV95cUxOWWVqZUY5RkJOZXhIRC1Ec2ZmZERCRFpHODY1MUVaM09hclhyZWpwMUxKanQ3QVZ2Z1lpemdvbHRNLUNGZHpveU9GRjBXNmc?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "抓到瑕疵驗預售屋整間牆面凹凸不平專家曝自保術"
-  },
-  "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPNnJhRHd6aUl6N0dKR1NxWHFodU4tcTBkMzM0UDZTVEx2SGRiRGNtQkE2QTU4RlNUOFBhLUdBVzBKQ3RsTlZBcmdHVVdCajVlbHZHLXp4OWM2MDE5Zzg1bEJ6UEpvaGttV0E3WkFCTFlaZXl6bkVMdExXaWpadVpfVjNaRkRZZktOdnJvX1hDT1l6ZDh1ZjNFSGVpeWdDZ2xwN0N5STBYQUtjZDhQN2J1S0JHSWN0dXVrUUhzRnQxaG9CdVJJMldCSlB0Y1FnRFlzcjFNTm9wTThhSjE5OVIwMHU3bDhQQXhJa29HTGt1Z2puTEFfT1g0TFNCdzBMSXN4eXhKTnplbjRoT1RSNWNBLWVRS09yRjRCNUVFckV4Ui1GYUwzYzlLVVY5YkRqTjVpOWdYcW1zQ0Z5dmpVNTFtVEtZejBJLWk2dFh5dmZJWUJPMFBIc0RDbl9QSlBzLUEwQzRnQW91Z1JuZjdD?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "超崩潰新建案頂樓設計遇風就吹哨近鄰被吵翻鏡新聞"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLbzJCM2xjQnotU2V6M1F6Q3JWcEQzMFExb09obExVMzBtYTA4TmIxTHJHU2JXMkhtRE1JSUJ6a0l3eDRrUFMwVNIBTEFVX3lxTFBZQjNYeUEzeXpqMHpHSzVMZUdCRjNyV2Z3VjhLNk9oRW0yZ2NYSVNWczlSS2x2cUpzTHVjWjBzdTI1LWNKVFNOWjd0WEs?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "紅斑馬新服務上路不用再臨櫃收國道罰單線上就能看違規影像"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFZW5yLUlRSm5WdFp3b0FSVnlHZE1Ncml5aEFlM3dvbTZqLXdZbkVhNUI3c1o1ZUpEZW1yTUtSMFhna3RPZlNTWXNzYTR5Zk1SaXFVbjBxRzdGYjR3VDdv0gFkQVVfeXFMUDlrVU9ycnF1OGdITGx1aTdfRjI0TjEwSFRDd0ZfbHVvT3R5aHdKVG9DV2VHZTh5LUt1Y1ZXZ2RHMjhKNTRLb3MyRGl0UmlLS1luTlhqLXNLNzZXSHFocWhSdXJNbw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "青安幫到誰3歷年違規最多是轉租占比近95"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfcHo0akxyV1Bsb0FmTmUtT0ZCQ1phdERhYlkzYWJKRWRIVWRkZ0hQSzd4TnZvRmw0OWVJQl9NMkRxNlpHbEhTdDNiWFVPMW5jVXRzOThrc1pwY3V4aEtF0gFkQVVfeXFMUE9vUWVGcFlnUWNtNXE5aHVLampaTXp4T3NWUWdrS2F1M3VGRXJsbzRINVFDcksxV0pkd1ZEOFNQVXR0NU9nWmUycWpScWFfWHZTYTVlTGZkZkpwZDlvWUNVRGRPbg?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "青安幫到誰1青安30上路4個月育兒家庭申貸占比逾13"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTNQeDFueHF0YVhsMFBmdEU0cFB6UThGZVQ3a3dwaFlMOG9NWlVOU0dXMTNUd2h2di1fQWUtRjlxZE5aeHc3RXd2bzRjY19JV3VqdHVtdzRlRUlodGp4aG5yTl9DbmJMQkJMVUZ0MjVhX0Q0TGFDT0UzRnd0d29aV3ZjSENiOVhy?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "豪宅貸款認定門檻提高1000萬元高總價住宅換屋族自備款壓力可望減輕"
-  },
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtT1h1bUxwYlhrUVVybE1tTFhudmlqdFpsaE1kMzVJVXRONHNqczJWSUpSNS1rWHh6MlZSVzBxaDBzbTcwZ0FMQVpCMlpMc2gxWkZfV0pRdlJQemNCd1F6OFk1eGJaWU9F0gFuQVVfeXFMTkZuTkdEcWlzMVk4bVNsYWRycG1FRXE5NE94OXFoZk1yMUpCQlhYOS0tNDV5ZWhGWXF3d3B3b0xvZm00OFI1WHBYWnp3dFlVQnE4Y0ZSVTdra09MaFBYNHRxaFdtUDUydGd2Z1ZLRFE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "欠債67萬把房產贈與妻子銀行壓線提告撤銷法官准了"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56X1pvSHlSbnQ2b3lXc3ZLWnhBeFdHUHgxYTU5UDVONzBnYlFfdWVYRjMyUjdvVW5uaG1wT3l1T0VFTURPZjRiNHotYndrcVI2NlVYRjBha0N4SzRCSVc40gFkQVVfeXFMTjFSR1kzeEY4VzJqSjU5RWxwWW56TGJCblFQNlB6VFBqWWlpOXZHUWxaU3pudUxHdFcweHpqczJUQmFDSjNFUE5hZmVUMTBuQnVFQVBER3hOSVdXWTJZWVppZmx5aw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "雲林明年公告土地現值出爐斗六大同路愛國街口每坪585萬蟬聯地王"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVDUtc1N1WWNiQXBTTTZMQWsxQjlXSmhtQ29aNzRfbzhSLVZ0OTB2TjRMWW1xeFZ1X2tEcC1ISVhXT2NRWjY0eGJDMXJzUGozNVBUSGFzSFBBdzZwdEow?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "60張土地權狀託姪女處理竟全變她的姑傻眼怒告討回"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGtEcmw1b1dCdE1ERHpncExwQlBKcGdpMml1NWdLMTV3Z2FoOTNMMmgxbXNiVDVCbHhvZHdKM1Qtb293alRmdmFXQnJCbXhfUURIYmtCdURsbTRRRVRNaDhxM0NZek0xRzBVMDZBNUNsQy1PaE5lQW5ZdHpCRmdEQWFLeFhGbDBF?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "賣房差幾天稅金可能差10萬元情情提醒節稅規劃要做在簽約之前"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlaktwR0UwbUlvQVlTRTJvQlVEVjZGZ3ZJeXNfSTdRdGlaSFp4cVB6RmZ1ZVBSUzJCR1F1THFLeXBSOExVcndLbmNCTk8wQdIBX0FVX3lxTE53bFhMdVg2V0JZVjNZLUtYVVJSeGJkeGF4WEtobWEtQ1hfcm53WUUtT25lUmw5LVIyeURqcXF1OTlLeWVkM3BpTXZOQmZXN1Mxd1RPWHRMRHBpeDBaOWlR?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "375減租記得續訂新北445件將到期地政局示警逾期恐註銷"
-  },
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHdkhfekN6QTJIVVZjeWIwYXViTHRfVWlpRUVmbE9tSXZQd0FMSE1XMGpXM0Q0MHc5aTlvSFMtcUM4ZFExVW1tWUs3b3hMb1prOE1aM3RLa080NHotalRkYTRUX2dQZWo3T3NIVlJR?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "失智母遭女兒牽手按指印350萬土地抵押爆官司姊妹撕破臉社會"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVdUN09JR0lXdjI0dnp4aHJUeWZ4OExTSW44SFc3QWZid2E0VFZDQnQydUpFZE5jZ0NtWndpNXlNX3RMY0ZVdE0xcmRickpkUzlldVhiaDNiWUJsM19IRzhlLUpaSzNaRGV2SjA1QjdDZm5ZaTdmdTJjbFAtb3VUQkZET3VmQUEw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "2027年全台16縣市地價盤點台北101每坪7104萬元基隆廟口30連霸"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JeXdPVVBvQ01lUEJXNk9ta19ESVpON1VEUTlyMl9sTFNXdkZ5QkVyeHBFOFU4VThNeXJLNVNINFVSNzhLbG5TNTFFM0FZdU50WGc?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "土地公迎媽祖婆白沙屯媽祖12月27日將訪屏東北勢頭福德祠為何由土地公接駕"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wSDg1TlU0bG5wNmFHTk83eTVhcWgtOGNNVmpRbGRXLVhqMXpNcVc0WUx1UUJCb0NwNHNPMGxvU1V2NEdLSE5aTtIBTEFVX3lxTFBzdFNKdVpsNm5yYU5ZNzlHbDFSX2lodmxVR0ktZFhRdFkweExvZTI3VzR0bkJVeG5YMnZyRTh5N2VqSy1SRmZWQmNwX0E?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "證實正在找台北辦公室盧秀燕笑了地價蠻高的"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TjFKMzNyMkl6Nl9aajNicTl2LURKVUltWjJUM203dUJaLUx0WEtDQWpVdTJ1b0Q5NzNEcmU5eE9aaDVkRjhodmx3RXVyZDhKWDRNMnhLbXNZVUdXYUlR0gFkQVVfeXFMTnVqNUxia01Ta1JVVlJhdkQyVWR3dG5La09GWmVJVTFFc0tRVnZpMVBqSkpLcTN5S3Nha2I0MGZRdG9UaXBtOWNkZ2lWVEdOT1QtWkhqQVN1U0NiNnR0SzQ5MFFZdg?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "彰化土地現值連漲4年2027年再調升152地王屹立不搖"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcnZFX0UteU9YRnFKMkM0MURKRFVRRVdhU2JCb19raE92cW95TlVaMEJzRWRPNUdBY1dCTmE5b1lYUVp6ZnZiZlhGbk9RT2V1WnJZa080cGVwOUg3NEpPZ1hGYnRjdjA0Wjhz0gFwQVVfeXFMTktMeXl2QllqaWQ3TzRSZFQ5WmdJVl94WHJIOGtySFpZRlVKeHYwMF9Fb2Y2OXJRVXpCMDgwLTAtTWp4Y0hPc2lnZVVPM1F3Y0xsd01rZDUxSUdCcHcwdXVjYk12WnYzRVZ4SzVuSlNrUQ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "老屋自辦都更找人代操怕被坑立委盯上建商借殼社區簽約前必問3關鍵"
-  },
-  "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeTVsZDVKVFgyaEV6YkRRZUZaSnNnUjZ0RGMxZl9jVXNZSTF3dzBiX25CYXRwQ1Axdk41Y0dJbTZlX3o5UUtDS2ltWlN5T25BZWlFZEpXTXNLb3VGSVluZ0JFQWRkVzJCY1J4RHQ1SUdrYUhXTEVGQ1pvSm1uQ20wbmdLUmRNdDIwT0cyRDFzUjlfUzc3aFpMeG93bzRsS1l4S1ItcjRfcDRrOU8tQ0FKMnNNTmFpcVlTbV9iTE91b3ZER2VmREFHUmpqa1c3a2ExYU9uQmxhRHJuQUZfQUtDSVUxUXpaZkcwZkdXa2YwTldmcndGMWVlM0lYZHRjVHJVMXhaUWxXUmxVdw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "市長上任新北催巨蛋台北加速都更"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85RE5hdkdpVnNQVWtMTlR5a1ZrNmlfVE1DYzFEN1pHWlV6TnZjZkRITXhzS21sZlJuVjVtSTJabGVEQXd5NUwxMNIBTEFVX3lxTE5sbUEyM0FCbUJyTEYyWFI2RFY3ZzlJcjF4ZGVOMTYwUmpSb3gxTTRnUzhBT1pjUjBSYmk5dnY2bUc4V3dqY3pFaU9hcjI?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "等了3代永和中山路都更案今動土建商曝1波5折心路歷程"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EWXZ6OS1ONzlqUnNJWFV0RWNuZW5PdHUyX3U5X0JtZmowM0RwY2RvelkwMFcxN3JmTEZyell1RTRzUnZQY0lyVm1qZkg3X2c3TGhJb2dCX0dVSU5zenNB?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "欣欣29日股東臨時會擬啟動前館地上權招商要聞"
-  },
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxdTdRaHhUZHk3YXNUbUhEYzBkNDFmaTJWZFk3bFJUSWFmejhudWZ4cXZXaERnQ1JkUm5zYUFDOUxJVlJMaG1Cd18xeENtQWRh?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "免稅變課稅爸遺產全給媽媽恐埋稅務地雷地政士揭2大代價"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LTEMtMXAwbXY1YzhyT1VyQV9MUjBmNmtYQ0tPMC1ndENSYTRCRGMzZ1MtVE9nVkFFLXRCMXRrSGZnU2wzMVJYS0ZEekhXc1pFMzg3WklUeDVMUktsVU9v0gFkQVVfeXFMTkxGY3haeGlXY2h3UzgyZkV4eXFtb0x4bUNKdmZqTmFzZy1WdTVXNlFPV2JBbmRJVG1uWTFrSV8zTkVtN0UtRFhKR0dwdEVGYkdQbHFuLUVYLUU1eUdPRXR1ZnRySQ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "共有房屋持分各半收到房屋稅額卻不同設籍及持有戶數是關鍵"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Qd2dDR19ZN05ac3VDZFMyVlVGbXF5d3hJekZ0ZXVtdXBsczd4eW1jYjhHOTdEdUc2eHVxYV9BZnB2UEpFUzFmbnRneE9NM3RINmc?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "新竹共有房屋持分各半稅率仍可能不同高虹安市長說明自住認定"
-  },
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0hJbVJVUjVXQjVsN1h6LWtCZWtXeTJZTWZUZlp1Q0NSdm8tQ2ROUkJSTW1TQzdqOU4wYUg1M0k3S2IxSWVpQk02VmZWcEF5OWVqM2ItTVV2QXRmRE5nOW1IQUVTblplT1lLbmlIanFMRXFiUnFnbkQzM3hKTDQzb3dWYUNKYnc0TUNzelNLNHNJaF85azMyYUI5Ul9HdGdzOWFvdnZEYjFLVTZCNUtuYU53dXZUMHk0cFVNTW5sWENQNkYzVHI5SzlR?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "mygonews保障市民居住權新北市政府積極推動囤房稅"
-  },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDaDZ1ZE1CTUNwdzZYRWs3MVlxN1dkZTVUaTl6QzBTQ1ZNTzdSQmxLdTZkV2k5TGgzUDNlaElGb1pkZDhOMjNzYmtqNkhxMTZ5YWthSmZiaGZjdXJXWXJZ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "賣房想享土增稅10優惠出售前1年怎麼算稅務局揭3種特殊情形要聞"
-  },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFY3YW5RMHl6bWUzN0dQQmhnOHBqb0s3b21ySkNZQk1FdUhkV1JFQm9OOUtlb2NUVXFQb3cwa19XS19UR2I5M3VfV0I4TGxDaXpnbkctYXpZRktyaGJFbHNKaXYyaWYtdVBnZzZFczdoSHdMSHNIb2VHTEFPY0pHZtIBX0FVX3lxTFBMMlNTVzNuSkZNRnJUci1YdkQybmYxV1ZlbFBxLXZqZnMzbklUSEVCX0R5QTF0eks3RzRuRTQ0XzJTTHI1VU5rSVNHb2tNczFhUTZ2RVVQTDVNemxFUDZZ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "減稅利多財部明年遺產稅免稅額升至1492萬元"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CazFIUzhubFlMNTdETElhU3k2azlXQlo4MURzT2RQTVU4bmRJMm5YNmpkYk5MZGtYN3FkcjZtdkFpUnh0d1hkWdIBTEFVX3lxTE9scjBzU0lXbER5Z0xIazY0VkdHY0dLRENsMVJ0RTRyS3E5TDBfNTRkTW56XzVPaU9PcUx0MGliemZPUXVuS2xiQ0NpaEw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "爸爸住在高樓豪宅總說很舒服兒子一開門才知道他一直沒說的事"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiVnRIMXluUFBLX25pRlNiZEhFNnpTbjdrRzZuSWJSdDRHTmJMTkVQVDlqNnk1d1FWbzNDS1dLTE5rck5VYi1jcHBsYzRaZk9YQll3aUNvZklNMTBkM1lDQ0VCa1lvWjl6WllJ0gFwQVVfeXFMTjVMRmZxazh5MENBakJoR3FNX0JPZEZUbWEyd2M0c2o3bUpUN1MxRklQTEhONnBQSm5wOElPeGZQejNmdDF2MWFqNWxwQW5VZXBiYW5CanRDY1o3OFVTVTNiazFzSkQ2aHN6ZS1rVGxKTQ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "青安末班車效應消退11月新增房貸大減202億元平均利率升至2357"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IWUQzSEpwVW5SeUxObk45bGVDcnZyQVBTdmdXV01IYmhLRnNjanhKT0RsbUpQaGQteFprVHU3UjZ3TVZHZEZfa9IBTEFVX3lxTE5rZDExNnU4UENIU0E3OWpFSE42ay0yR2RuNGE2V0ZCVUJwR2RzVllGOE9qV2VhTGRTcS0zT3lRRGg3ZFNObm5qV1BITHI?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "新莊塭仔圳首座超大社宅今動土蓋925戶近輔大站6千家鐵皮工廠全拆光"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlAwVzY0V3kwU05YdjhoZEhERktzcFd3bUhvX3RJUlJDVGxkTUFtOUFRbDVJaEJRaXZ4d1FSQ1VTR1dGY2VGLXVSYnVGUGpSX0ZCb01YZnoyWllGWXJxZTRDSHR2ZG42RXEyX0k1c1pfYVRjb3pTcTNBeW1yTXVGQ2NyOTNQYkUz?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "房客搬走還在領租金補貼房東退完押金別急著收租約少做一步恐添麻煩"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWFGUzJGU3NDSnJOMkNLMUZzRzBNQTBKN01MMS1KTG9FdkY5ZE1HeF9wUUxybWVjSXo3LVRsY05lRkc2US0wZmFjRi1CcS1sVUFYUmV1cWhRZDh5Zy1XeEN2dWtkamZ4TEcxOUU3eGV3dXFzNnFHLTV5V014TndOMkdveDdBdFVQ?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "假租約申請真補貼恐換來刑事責任冒用屋主姓名最高涉及5年有期徒刑"
-  },
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBITUFybVpNbEIweElBV21ZVThVOUVIU0E3bEtYTVVxQjlBUDZ5aThDRVVONmQ5MFlJcDRuaWdKNko5WTFzRG8tZm5GdTJuNVBCT2s4QlBwSGtzaUtiRHJuRmlFMXBzRDU4d0V2Sm9R?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "搬走拿假租約爽領27個月補助房東收節稅通知嚇傻揭穿社會"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzSXZ1ZjBrbGprR2FVbldzaUZzM2hfdmJNbmZBMzMxSGJsNldZU0lJbTNDYUsxR2dXT3ZLSklWd1M0UnEzQnNvd3ZXMUxHbTdiQ3k4enFZWFoxVlNyMnQwNlpWbkQ0TkZwakNV0gFwQVVfeXFMUFNNaVlPeFcxeEliWWxxR2xmZ2FfOV9ITDhPWTZDRjZ4RDFRM3R3bG1qU09sTnZsdzJCckRMeEZkUF9LUlg2U1ZtenpESnRTWGZzclozVWNjSk83TVJuUUxObWZMRkg4RWVsZEF1N0RQdw?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "租屋公證別只寫房東收租內行提醒這筆錢沒列進去換屋恐被卡死8萬元現金"
-  },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wLU5pR2NJUGE3SC0teTJ6bFl5QkRyVkp4eUJ5dlNNcXZMZEoxSU5wbUNuQV9ocUJEZG1CX0dGckVTRlg1ak1tTGpvTGdiMC0wOUpGWHNDWjVrZFBGUVZQLTYyeGo5ODNLVUE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "買股vs買房大對決清流君建議租屋歐印etf20年滾出6000萬帥過頭反嗆股票囂張太久了最後竟喊買0050全場笑翻"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTcxMFdwdDJGZ2wwdVpXOGQ3V3k1SnJZN2ZHdUdUV0VMRDVFVHhsNVZEa3BFclF0R2gyM2hOdUtEWHBOSlAtUGh1LWpzUHBrVUJOYU9Yb28yUmRMcXJCMEo3NTloY2ppTFY4NHpEd2NuRWYtOW9RNFVyXy00X3hQbXd2UFh6QjRL?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "幸福自在獲環境部循環標誌肯定創辦人以家具租賃實踐永續生活打造循環經濟新價值"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEc1ZTlGYlBLZl9oMWIxNkxaT2NLRUpHZDBQZXB1WWkxVER3R3ZRRGRkZVpXR1dzUFVGU3NfMllGYWhJZWkydDBPenJmZ3k0dlkzdVo1VnlsS0NpbUZwaW1qUGpoN2s5clZiX3J6Ykk3dFgxekZDaGdQZklzNTVnX282RG9ZUTA4MkdiY01B?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "室友搬走還不付房租房東可能向一人追討全部欠租合租族簽約前應確認連帶責任條款"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VZ0t1RTNhbzhoaUsycGdMM3lPenZpcWNfUWNXVGh1Y2Y4MjEtMHdYZW51UVdacGk5eUY0M1VlVlRwd0R5OHN0ekJrY0lmRzU4aDYwVHJRUTNuT0NWMUxLN3A1c2c2aDlBMS1z?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "台北租金貴里民活動場所難覓里長陳情"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXBCN2U0Um9qYjZDNVFURTYxN3BCRWQyWVVabVJWSmIzTXZob0o5MFVqUUpmVWk2TkRlZGUyLTlxdWhUZl9INzFEVEpkMHZ3QzNZcjczSU54SnFiX3Jnek1IeDJtS1ExV2tXRW9Wb0dPUFZ6blBXRmRES3YybU5Dekp2ejdwNzRy?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "建商忙著蓋小宅板橋大宅均價卻漲287山哥別低估換屋族的購買力"
-  },
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FTFJUZDFVME5od25zNG5ITHNLNDlfZWdyWWozN0pEcEtzbnVCWk5pbDQ4cVN6UjRyT1BWdW9XN0lldk10RWJlSldwSVZRbGNp?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "別被建商唬住貸款文件沒齊就被威脅解約官方曝這3件事不算違約"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6eXNMdWdUQ1hQWDFyenhZYm54cWtkVU1pdWNFakJpRTFUaHphcE9JdnpyeVZjUkYwM1pVeVhrcWFTdTFqeWxqNFlBZHF3N2tfejJiNnBwSVRUd9IBX0FVX3lxTE9DX3RNNXYtQzAyaTZIYndGakFfb3FNY0Q0cDBJTFhFNTEwTUMzUHBZWUlab0V4UUZvbXhjQTFDRUNiaFZRVXRZV1hIUlF6YlROWDRLTXI1djRRb3FWWDBz?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "9隻狗狗有8隻住豪宅唯獨牠睡在角落小破毯飼主嘆氣真的沒偏心"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tdE5fQlA1LWxmWVpCaWdmNllYbkNMQW5rX3Z1bVNZdWxBVDk0d1hPM0o1Qmh2azhPRFJ3enoyUG9udkRrWTVIWm1FVHhqLVXSAU5BVV95cUxPQkw1ekJVWDJhMlAxM1RrRHhUYnQxSDZMUENSWEltOWZUUFBmdE1iYUlmVzhXSFFlZ3FEQVdUc1B4OTlfWExpWUxJcnRPeEE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "新北豪宅市場洗牌1區擊退板橋均價111萬稱王"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHT1ZndExtUFo5VHVSYmZueFA3ZEFGUGpNc0xyMVNOQkxYUUpDRzFIdlhibEdhb3lSbGhWVnhwSGRKNmRnYTBXd1dYT291Z3h4SVE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "歐洲頂級豪宅2027年看漲倫敦因加稅恐逆勢下跌3"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XVnVqWV9MSnBhOHZ1aUo3RTk1amx0Uld1Z1NIQWM2emNxQ0pMZW1sZjliOC1PV2VqdDE0SEs2ejJvbnNpUFdlMnk2Q2xvZ1dzU21wUTRTYlNBc2dzTEhyd1E4Y21KbXZWT0tj?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "胡瓜訪收藏家豪宅見百萬石馬求割愛"
-  },
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTlhdXBkV2RNMWRjZTF6M3RvaHBMRHpqQmxRYVZxTmVXMlFEVlVKOGwtQ21tZkV6akVWY0I5eUJkRGN1UDhrcEFPZkFYX1dCSGwzNzRLbkhBb2tUWkdxaEd1SlViUmNBODlwNFU4Q1NiRHQ0OW93VXN0OTNNSUF5RjJfRGJ0OW5WdEE?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "搖滾天團吉他手豪宅遭搶妻抱早產女跳樓逃命雙腳骨折坐輪椅8週"
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aWnVtSmF2b2dNa2djWEtJeTk2ZGJFV0UyM25SQmdkQkw2U1NUMGp1NlAwS2ZXLV9PNTE1eFFFQUl4dGtrdHdlMUpVT0Y3UlhRdmhTV2NZdHhxZ9IBX0FVX3lxTFBQLV94N1dpdmxaemsxekxDQmd5ejFTc0FxajJDQmtVazVITkFKVEE2Q2ZxdDJpYmNiNjRWa3dZQmw3VEJkSzU4MHdBSTE3MFg0RHRwbHNjVTBwa3h2Qk9v?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "張曼玉無預警返港過耶誕罕見曬居家照豪宅耶誕樹曝光"
-  },
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSE44c2x5UEFSY1FBeENiVktkZEVSblpyQVB2TU9OY0ZHcS10b1JnS2N1MWVuSWRnVDZLTzVYOEpPcWpBcmhJZEViRmg4ejDSAU5BVV95cUxQMTlHV3J4RXBGbHFZeVhsR2gtMUpmQXJWR1lBNVc0VXVjcmlSOW1uRnJrX1JGSzczWnVOUUJhV2pBWHRRbHNFcG5jdmlIc3c?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "90億醫院進駐寶佳砸23億買地豐原預售還有3字頭"
-  },
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04QjB5TEhTaXhOY2U3YVVWZkpiY0RPVEhuTF9tdktMbm1fT3ZKWmhnQkU3WE05VTUtTjFnOXJUT2cyUHlEYmpzS9IBTEFVX3lxTE9Qb3JkaUlpQnppWVhrMjFrbEFWNW1sa01mUXEtOXV6T3JWLVBNQ2hmVnk4SGVCNG1zQ2NwLUdsVk83MGpwMTVZQTNkNno?oc=5": {
-    "date": "2026-12-27",
-    "title_norm": "震撼中工股東會沈慶京今日恐失去經營權傳寶佳已取得多數優勢"
-  },
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IcUt2dlNjLVZSOC1SZlBNSmlLa0RNSFF6YU41NzVxUV9DdXFfS1hMR0lGSXRadUZFNU1ob1UyRHlsRVM4UmVlaG53OGRtXy16Y0VKcmQyd2tJeVYweUtB0gFkQVVfeXFMT0p2Z0ZoYk1xTHVtRmtFQkt0d3RFV2ZpWTFhY2xYZ241c05vYTZXenFzYmc2eUZIeGh1TjNGRURsMjdiSmV4N1duRF9ITENfSTZ3U0hrT2tfN3dNc1BpcVlHcTl6RA?oc=5": {
     "date": "2026-12-28",
     "title_norm": "第七波信用管制後中古屋房價陷盤整七都漲跌分歧"
@@ -1638,5 +1378,513 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1EdklRMVVVdHVxQ1k1alJ6cWFnRnBRUkdOVFF4N1VGbXBObHpJS2doVG1qQXhSUm53QkJRQjdObTM5aHNBS1ZmcW1JNDVaOFZaeVZZQ2cwRW1fLVQtejdJVjRoNzNiQm9PcEhmY09DN0d5dw?oc=5": {
     "date": "2026-12-30",
     "title_norm": "中工法說會寶佳新團隊入主2027年四大營運主軸出線個股情報股市"
+  },
+  "https://news.google.com/rss/articles/CBMinwNBVV95cUxOeHpaTVBodTdMc3gxbGlNRDBvSDRRckZWd2dTQk1mZ04tNHZLMk9YS2dhbHhaU3RjX0ltQmotakxkcVh2RVppMHd0djI1anM0WGJObkJQcEdwTUZ2SFBwd2liS29CUUlZckdzZkZGb2xieTJvSlpWMkZWVWdjbUhzWm01S20xeVkzcjlvUU5qZWlZamd0dGNuZlV3ZFJxRnVmVlB6N1AyQXJJZ2FNazN3T0dweGUzZnNudzhfN3N4NFpFSW1hVUl4U1l4ZGxhZlhlZ3ExTXRuQ3VHUUUzb3FLa2pTemRHc0I0SUp0WmpkakxfOVAyOWhWMUg0c3JoOFhBX2tWYzdJSmoyU2M2WkVIMnhKSHBtcVRmQlZLbzRFcGRPbHFZbmZFWnRLNFB6eE5sMm9UVlFjeXhLRmc1UDZQemRVQWVHbzNSXzA5ZFRRekpEVURhRU15eFVBV2JUNlpPd3VJY3A2ZGpWblFEQmF6M1cya21RdUZLckhla1BuVDY4N3pCNWpnRDJ6REFRb3AxR05JWHRnNmpvM1pzSnFB?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "國旅補助落幕冠軍縣市狂吸29萬房晚2件惡意哄抬房價全是這商旅"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBENTdzbGJMbGlHczM5Qzcwa3JESU5xbDJFNzlTN09UNE5ENmZDYVJmeDN4T3RUYlhQQ0xOLUw2Vko5d1I3UXNXakhCeHltdkVP?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "百萬房價時代央北品質決勝江陵天銘以安全健康定義好宅新高度綜合要聞"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BTlZkU1hLMC04YVBWRVBDNkZBUVRRWWVrQUJhTVFfaDVIOUhtanZRcDZPWTRfNHJXLVd6S1BrWTFGZmNub09ZXzJ0UVp5cThISFA0anBpUk55QkM4NV9v?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房價跌年輕人更不敢買房吳淡如拆解台日經濟結構與買房迷思書房"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbExfT3ctaUlSNHZ3LWxCOHJ2S1Jaai0tYU93UDlaSXdvUko5MTZpaDhrZEs0bFB6QzNPR3JvRVFBaTg2TVl6MTFHY3c1WjJITzFXNkxlMHZxaHNUbU9ZVTRha2JlWXhKSURB0gFwQVVfeXFMTkV3X20xVnV1YWZZV2UzbVZ5RnJmekdHeFBfTERhWXZ2M2hCX1BRLVI4bVlRZEM1d202T3RqSDM5T2lGLTRDZFNRLU13cVg3YVpjRVRGSzlyNXFlSkFDTzd5a1M0TGREMUdWRDNQZjJwdA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "民眾居住壓力難扛近失控房價有解桃園城市願景15分鐘城市規劃出招"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5peDZNQVR0RWREd0NUU0N1bWFWaWh2UlJMbTFRd1VORjB0NGpuRDJISFhlN3NVS3RLLW9qZWNQOWNIMzFLQUtUSlJVbGhjdlZY0gFWQVVfeXFMUDQtQmt3ODIzRHBZMkpBeVJjSzFfVGVrdko3QWR3all6QUhSWDl1UHJMTHNjME9obUo2eWFDQXBFSWhVaEdGalp1cXRoZkJoSVQzZ3RRN0E?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "防旅宿業者哄抬房價觀光署違規將取消國旅補助資格"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13ZmlMdDNBM1ZOS1RDTFpXWEFkWXVqN0RyMmxDVzBWY3B3OHUzc3REQzBlSjA3OEF5RU1jZGlVXzlOSkpvX1d1N2VYeXZadE0ySUtDdjZNQTdHcXcwUmEwTHg2RmnSAWpBVV95cUxQYUxJRmFUS2pFRXQ0UUxuRDdETVhmeG9VYklxMmlzT09DbzhQOFhxQ2dFN1VDd0hfV0ZLVWdoMWdmalVTRlNubWN3clVHOWg5MUExcnlHLUxpeGNvUUEtck90Ql9CZUVVaGhR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "國旅補助花蓮使用最多1業者涉哄抬房價終止參加"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YYkJIM0FKVFQ1N1hLUnZWZEZFM1FEaC1DVk4xTmh5bkM4LXlqUVFOeVdHbm43cloydWpwLVpHWTg1TEtLVWdvNV9OTU8wWmZWMWRFaEpmUHA0S0dsVWRQM1J6WkU3cTNiVDNEWFNn?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "國旅補助趁機漲房價觀光署證實嘉義1業者停權3年"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rQzJBNFM3d2YzekRZNmZHdlI3LXFlTXdIdVFBOG5MeFN3clFuYzZoa0pHU3J6VVRrX240cU45Mk1uampVWjBzb3RaOXVtZlJF?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "青龍國跌落神壇桃園7字頭成交大洗牌中壢竟慘墊底只剩5筆"
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZbllCZFJiNU80MUttTndUekdWZlY0TVJLalB2MDNRMWVNSEdtaFZhVzJ4Tnk2VGM4QmxtOEVrdFdSNzFVM2xHdUFURW9ZVnRndlN4OVV0REowUlRmRVNnTEVR0gFiQVVfeXFMTlluWUJkUmI1TzQxS21Od1R6R1ZmVjRNUktqUHYwM1ExZU1IR21oVmFXMnhOeTZUYzhCbG04RWt0V1I3MVUzbEd1QVRFb1lWdGd2U3g5VXRESjBSVGZFU2dMRVE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "2027房價將迎起跌點專家揭3大重災區別急接刀最佳買點落這2個月"
+  },
+  "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVmg1R3o1QXgxYXhLWUZQQ1pUUmlQX0VPMWt2Zjdjd1FvMmRPcEw5NmJoLXhVd2o1WEVSWTNfdEdIVDdlQ1Y3b1ZnZ2ZXaHFhYmxvNW5veW1DXzhySGVsSWNQRzhxMzg0SHRkRnk5R0dRNEJDbFFsQURmVHQxSmhVZU5vMTBoMHg3TUVRcC1BYVBBV2lUMm9GdW1TcFJvbjU4ZDNnejhGVmhGWXhJajFMQ19ramoyV1U2dXVuN240dEFTVlc2V0hOYlgyZUh1N21IOGFMb2cyUG5mdkltSm55cGN5bVNVTnQtbU1nc3pBdkxzRks2bUFURUFpMklmNkh0djdfV25QNmp3dXkwSmxhNUgwb21zemN6Y0FVdnJ4U1FJWVdvYVVyVmFqeVVubUxtY2cwNHpRYVRnU2FLYmhrWWR4UkdIc2RpVVRfTW5tQnVkeXdfcEU2YUFtMXJPcVNDT181OWE4Y1FEU3JtbXpVNmU4ZzFMUFMyR3BTM1pSVzJBSGQ1aTEwVTdDR3FUQTJLRFF4WDF0cHltMDA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "平日住宿獎助東半部包辦前3名人氣王嘉義1旅館被抓到哄抬房價"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIX2NiUGJfMV9FRGJONjB3RjUwRHh3ZC1YdkZ3VzJJMUYtWkJDSkJZZFJpWGwzbkFtdWVQUy12ZXZtNWZ4clZLbVFyclJqajV3djJNNUt1TEo5SlZl0gFiQVVfeXFMTXRDOC0ydTFFbS1lOWZyQ0xuR01RX3FXWjZCYzNLV0s4Smd1MEhvTUJZX0c3dW9qM0tlWGtVNlFZaDJMcEc4S0NwQzlncmRHdWdTamd2RTlBX2k0Qk9LTXpyVVE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "郵局升息半碼青安不補貼首購利率差1倍房價就算讓利恐全被吃光"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GMnN0dVdsZGRhWFo2NkFQV3I5UVJENWpIVUZiR19FQncteXFMSDMyMGV6RElibXo2eXhsdkRfRTNRWXJocm9zSEFzRmMyXzlCZ2pPQ0d2RTJNbmcya0Y0?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房地產高峰論壇揭青年購屋意向日報"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByN0Q4QXkyVGFxZUtPcFc3cmF3YzJZa2tzaDhNTzZPeWFzVmRvcUxSMU9NcFlfZFVjbTI0YVFFRGMzeG50ZWZWeDBwLTF6WXRnUmkwNnF5V3FIWkVE0gFiQVVfeXFMTjJ6LVc2RUJqMElVcjd6OFdiaDVGMWl5VGRoaExTOGktN25kbUZWSjFaUWN2eUU1bGFaMlFDTjRaNWpRWHlzUFNJXzBicEYxMmFCT2VwYzJULWk4QWpkaGVTR3c?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "60年前大安區30坪僅12萬專家卻指當年買房也難會賺是因這1事"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iMktZa0VFODE3TnFvLXdTcDBJU2dfeVdJX1hRRUx0dm5kOVpNV19DTXJVSkhXMnp1NV9TUmhENzVmRU1pdjV2a3ZhMjNtRGJlYjJiU2pCTjhtaGpCWFJZ0gFfQVVfeXFMTmIyS1lrRUU4MTdOcW8td1NwMElTZ195V0lfWFFFTHR2bmQ5Wk1XX0NNclVKSFcyenU1X1NSaEQ3NWZFTWl2NXZrdmEyM21EYmViMmJTakJOOG1oakJYUlk?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房市新案總銷探八年低點新竹挾科技業紅利案量逆勢翻倍"
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2aUlaY1JmcldPMzc5TnpWSkIwTjZadF9iMzhNdWN6Z3p1OFpSN3JjTi1xUlhLRWRCZDN0bW01VnZWT2NQek84RkxLcW5yd0dZcDNXV0tMMjg?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "財經青紅燈房市陷低量風暴"
+  },
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVZVQ0UVlRWEtRN0JQNkNhTXhJZkZCOU1yRnhkS2gyN1Z3ZzFueUtPeGxGWDVvMWFWYi16UVNBYzJpdWFZZDdROXk2QW5kV2_SAU5BVV95cUxOQ2VVSmxmMHlROVVGRGMzVWlzZHg4TWFTemVqZm0tN1k2by1xSVZKVzF3VGpxOHhkTFVKS2IxR1FtYjdPTVZDY1J1cmhOdHc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "有人喊起飛有人示警踩雷10大咖揭2027房市劇本"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QX19Zb2YzRjdMSEhlTVFzNE9BNF8xM3Zjb09MYk1LVHU0N0RKS0dyWWFjRVpDb2RBWlpGNldEeF9iaUozMlBHUURrTDVfNG9sVkpLcUxacEhaN3o5c3Z2ZmlOZ0xWYktNSlFR0gFwQVVfeXFMUDFIVVlWa0ZnSmxUTklSd1RCN3RUdDBNQ0doSGRrNENIWFVLbDRNR1YwN0otdVU4X0IzSjdCTHAxZjA3X3B2RnZ4TFQ2Y0ZFQmZreFZpWDVoeFhiSHJUc1o5SDlkUmgtUzJYZzdtdk9YZw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台南房市交易量下滑業者市場信心不足恐需更長時間盤整"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aVDdxTGlzNmVtWUpPSUZadk1EWDdaR3NEejlrMkJzLVFzY3RyOWhndTZteERjWXUzNHN3bnZTbXlaakFqMG5ucENqd2tGOG16U0laUmstWUlXeVJGdnVmQk1mTDVMVXlrYkpv0gFwQVVfeXFMTXlaNlNIRTNMbmFLYjdPLUMxTlBzZW5NZHdJU3ZsNldpQVdrZHFMMkZvU0l3dVNwN2xFT0F5NE1SN3B1azZxODlZMVRBMWNQUjJtRkhYblhId1R4NGd2QnJfMTdlNzZUSUNMNDNsYURhaQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房市再迎千億活水壽險買地免等核准四大類型搶標升溫"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE14cUpEdGlJdXFkZWI1TFZsVHo2NlVMV1IyZUI4OHk0dWpoNEVzX09sQkZrM3JJRnE2TDJ5cTBibEY3WGhfWjF5WWpPZ3lsQ0hKSThRR21jMUF6b2R1Mi01S3NVOEZ2ekw5b1ln0gFwQVVfeXFMUDBJZUROMGVHMnpDZHNjajViNnVQZHBQWklTbnR2d3N2VDY0TWVHdTNpWWlzQS14Y2duQU51WmtKTkRDb1h2Sm1sWktNYkZyazI0SUQ5d1hHQnU0c0Z2WWRISTNKTDFYZmZpa3BVcGVVQw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房市弱老公寓先被放生新北公寓價格崩壞季跌31這波飆漲全吐回"
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KZEkySnB5dlhva2NKYzk5bUpMQ3Y1RlFwYVlDbEMzc2tkazlKYXhvclJqbnc3cFhucEVlTmRFVnV4T3dEWl9yNTJYb0hHLTB5ZWVRV0N3aE0?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "央行大幅鬆綁信用管制雙北3個百億級建案測水溫"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zVkstOThweUgteW9iWU9FVDRpdkNhZmtOanRndUdSbDlLcmhMWnc3UFJ2WEFVSTluQmNhZmR5Y3lmNENnZE92Q241UmM3OUtaU0RBSVlYcGdxZ9IBX0FVX3lxTFB6bHQ1VklQWmswYTlvNXlsdXcyTGt4dzQtZ05pYW5yX1JEUVM4NTNWY3NIa0J4bTdBTlhNV3c0T0FGSW81RFVxZ3cybmx3WUlZQTJvb0JPSUVMOWdqTENj?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "雙北六豪宅坪價逆勢衝高"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlOS0tZnRpNXJtNHRjWEFsN1EzUzRqN2VUYTliTV9qbkVTcnM3STAzZlQwUHU3SnBNNlU2TFNvZGlTRUVLaUI1S01td2xablZkVGd4NjFZT0FSQdIBX0FVX3lxTFBJS05ZVmFTQ0FkSmhleFQ2dFE5ZENQc1N3c0hiUkhNeTl5ZUZFMGhmY2VieGNmeHRsTDFXOHE2ZnZTMjNVZlFqaUs1SGNZMFVhNkNsbG5GN3llZkpEMFRJ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "新竹市房市回溫住宅交易量創近4季新高預售屋每坪672萬"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmt5SEFQZjEtcVBHSTllV2x2R25uZmg4bG1UWjNPRjUzeVZTbHY2MXVraHVXbmd3V1NsVEx2b2lpQ251dHZaa0J3dGZfZ3MtS1p3TXZKbXVxd2xRS1lHLXEyNXpsV1QyUkJOVHdPQ083a1N1X1U0WnFBSVdvX1lrb0R3aEJLOWNi?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房子賣不掉機場卻擠滿人房市量縮與出國潮形成強烈對比生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMivgJBVV95cUxQcG5TVDctTUZPaGJRMXQ2V2NsMTZPdnNKQTBiRTVrY2MzLWFmN2x1OUdlVGxRZkJNSVdCcGVvM2dhdlgzNWQ4eENRVS1fWmpqb3ZGREhYVVljNld1Z3dyY29XaXVHNFZwc0xSbWt1TVZONkZSSWtMV1FvdGJJY052SEszTFkwNjVyUGtBYU93UDRqMWxMZUlFVHVuWEotUWJVdFBYdGtBdmFMUHlDUVVBZTVoRFFPNjRfdHRJSEUwNEtJeDZXLXVhdTlsR3BCZXgyMDlhNXZmTjFhcjZjc3ZreHMtVFZ6ZG85ZHBhRy0wNjNpU3pXTFR3VUVnTWFENGZJSW5QbXFub0dKNUhXeGZ6NTN2RWxCaW8yZ21xYTBUaEdTekpBUC1VSHdZZnYyVjY4di1kYTFMTnB0YkFaa2c?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台中房市2027代表字出爐建商祭三箭讓利盼突圍"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZeUEySlFuSlIwZEM2bjdPZGg5UW1sdVd5Q3poVG5xQUJNVDdaREhPRnpwVU1sNnFkTGVQbTh5QnU2NEJMaHJOWWNVdW5vRFhUT19RVVVlaUtkb2ZtRzA5RGFBVWFPX0JUbk5j0gFwQVVfeXFMTUxzcFRmMUUyclpJTmp1R0M5d1lVYUd2X2V4MkFqdWEtZ250NTJjRnpHMGJDazdEVUZmdFJHLTQ1RER6Z3c2Mkh2Sm1lMjBNclloSlE3MFVnSkI2bGJoUWhXVTY3N0tOVlBsRUR2b1lFNQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "信用管制房市降溫公告現值卻逆勢調漲屏東真正撐盤的區域在這裡"
+  },
+  "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNd0dtUHlsZTN6NFdYZUx6WmZrSGczSHlUSk5fdFZvMEtFY1RtclRBTW13ZUtfR2VfSlk3SDduUkNRWHJ4bzMxdU44Y1RJWDg5VjNjRlhiVFkwUy1LUC01azdiMGo0U2hTRGRyWmZ2VlVaeGt4RXQxdERUT3VqMUxKSHY3RU1BTjN6dTBlSWpUYzFCQ2ZTcGV6TGY2Vy1adFdHTjlpSXBfN0VCSkh1QVl5YUJKenZHeUFGR0VqX2M0Rlh2SUZyekc2dzY1NnpaMnVzcXVodHFCa0FsYnI5ZDhWdW5iSG9JNUtNY21lMGFuQl9HRnlFQzNaZzk5eWticjVyVmhJcDBUckUzeGJtS09pTmFVWU5qQ3NjMlFNS3FGVlhacDFiSGdFUEJKWXR3Ti00NFd6LUpRUFYwLTI3NjRDQWNKSE9ZR0FGY0c3VmtDaGZJR3E2SW04cGFvSFR5bkE0dy1KQkFES0R2cHV6RDBOZjVwZERkX3cwOWROZjR6QTktcGVybEZXUWJBa044bzBWZ2FLcHpCRmxPOXJ3Z2xOVnFtMjFxa0tWclUwY3JDLTJLUGNMS183WFlqNkdNekdISkdOd0tUa1pPUlRBcC1rb1RzSjROY1E?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "首泰信義衝237萬元大一品苑登187萬神人10月台股獲利了結轉進高樓層房市避股災"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODhWaVBwOGZOYUhnb0NuLWhJTERUU25YRFlndHhwQ1dOV3FUNmhmbjNrNXVZa1hLMi1BQl9mV21VWFV0RVhfcm82dDNyZmwxRTc3bndnbDVUQ3ZXcmExUnZueVVFdnN4c1ZFcnV4bHJBQ1B6SWdBeGEyMUY5Z1ZSMEpn?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "三重中和板橋預售買氣熱新北q3房市交易熱區一次看"
+  },
+  "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYzEyVEFaaVdkUlNyVE40QjkyQzRfb3Y5cDJocmFYb2MyOWszcEpnU2FGbHFCX2pUU21qbWxhdzl4dlVfaUNBTS02QkN3Q216Y0tjQ1U0d2lhQ01uTTR2aDV4NV9icWRKS0lINGZNNkJ2bk9Za3VrZmJ6cGhuckVSZnA0VlFDb3FJS1gycENoY3pXWUFMeUxRSGpNUmpMeGExYTRmbE1ZQXVLTmdXTE9XbEU5SHhDcnVZcEFEX3ZTV3p4TWtFMGZrcFZUNGgyQUNiOWtyam1ZWHpkakF5T3VsZ0tSMFhIXzFONjJ0ZEtfQVdGQ3NqZUdFS0NLVExpdXc2cHdpNVlrNHpOVWl0WEZZ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "展望2027房市升息牽制買氣估續盤整圖"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LYWNaLTZ4N1V3OWNVaFFmd3BYUnlWaC0zQi1ieGhDU0JjcC0wZ0laRjB6aXA5YS1MamhYOHZ6OWhqUE1zZXZ6VVNzdHdEQdIBX0FVX3lxTE53M3lIQzQ4TnBEOEljWTc2S0VYVEZaTnI1aVZHakd3R0s1VGpqLWVoYlFDSjAta2tPam1KZTNRSFMzSUdxNHZBeTVJeWF4dFdGN3hVbWRsdGpqVFNieEhv?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "獨家錢變好借了嗎央行放寬房貸非萬靈藥理財專家曝2大關鍵"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iU01xMG93Q1lKdG1KUGdSZHpBVVIwYnFPVUkzcVM5YWV3ZVJqUXQ4NHpBSHpncUdIbUdqSFBnXzVQVXpnSXc3LVRGSkxlbG1D?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "同樣逛台南ikea南紡新案逼近7字頭中古屋還有2字頭"
+  },
+  "https://news.google.com/rss/articles/CBMivAJBVV95cUxORnBoMXY2U01xRE54NkVGMWR0bWhNcTl3TU5Gbzc1eGVfQU42SUVlY0ZJbEVJRTYtdXMxYXhLRjd6Zmo4NXJibHRfM3VKd29CbFFKb1VIV3R1YzMtdDFvVTVuQnRiRGZya3g5MVFOV0tQR3BnaExTeG14SlhGLW55V3FTcnNtZjRJcy02cG1Na2FfaG03VDRKRlQ1dkd0aUhBbTV6Z3R4WHdBSnd5Uk5fOXRnUlVsUjl2VTJRVE1sLWNqNXUyNUVfTy1zYlFIWkU0bWFCU3U0VFFBbVJLNTJsazVjTUpsWDhPcnZpRlRsMHo4RWJFTERvb0EwZ0N5RWVLaFhtTkE3RnMwdVBwSS1QZXdYcWhid1A4SFl0ejA3VDZwSFYyQ2dPVENzaUFWYUdnQy1LSGVOQ3RuMHhI?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "公寓換同坪數大樓多付多少北市平均貼補705萬"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFFvU0hsYWlmNlVBZll4akgzeWxTaGtmeFZ3ejBlTHE1N3ZOaUtMRGo3T3NjQk5CUnFyNUp0anViZDdhSnhDcUc1QVhIOVFlS1htcVVLbDExa3VfTWVRY2NBVVBqdjlGek1Jb181Z01SaEZiNlNMcEw1ZzU0STVpekRVc2YyWTVf?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "ai幫房仲寫文案出錯誰負責坪數學區裝潢寫錯業者恐面臨賠償責任生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PbG9ldVJtaERRcWN3MURXd25Oa2hVREhjSUhpTmxzV2JQaXI1X05ZcGNyM1hjUWJEbzRiZWc1bXdWUnMyWFB5c3VBdUpLOG1qQmdlRmZWLW96V2ttbEczNU92aERuMlU?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "中山區預售案推薦行天宮預售屋陞家松博40戶規劃坪數與開價整理"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE00dE9oTG9lcWFnN3RybEpBVHdUbGYxMWs1X05YcWFSM3NOTTRDNUZGUkdCVjRieFBzNXZ4TEoybWNFUTl0b2RQZElwcU1nVFZGemc5TGRLYjN1NjFNU1JlQWFJR0RvT2ktRVBF0gFwQVVfeXFMT2FYS21FUkcyZFJKdTZjcnNhbGVjbEJfczRZd2ZHR05LMkV0dDBRd3NCM1ZyUi1hNkNqbjQ5OHd0V0xieXBQZUpMQ3RxM1BGM3ZhejE5SlRYMEJ6ZWctWXFuaGxjcXRQUUw2S2wybzNfTA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "公寓換大樓預算差一倍多專家提醒進場先算這兩關"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ub1lYWE1GTlhHc3JkQlVWQVROUWN4c24xZ3J5bmxQR2liOW5ZWkpLNmRsUFp6dF9vWWp6N3A1ZTJ0ZGVDdDBmUzFiTHJHQVFtUUdCUjIzcFBmcDdlMFlJ0gFkQVVfeXFMTUx6UFNYRTVzTzRjaFRrQjhnejJZcEV1T19Vc3g3SXZVdWk2bjlqVW8za3VBSGZkYTdka1ZxXzV5Um1QMlB3Q0Y0OU5zQzVoclkzY1lvdVJuMi1DMVlxN2Nzdm5MbQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "王文洋家族又砸錢掃進同一豪宅御之苑累積至少持有6戶"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHIxUi0xN0pDeXBvREZvV2hfa1htdDBtTUJzbGxYTERrVmhDMjRjWElrUXc0Z1BibjNQNHVLekxjRUttdU9GT2VHSTRXV0dRYmM0LUo2U2xTSUdGV0Jhelp1akd3SU5kMUdsaktDODlqUF9PSHlJSHpOejg5Y2RHMEZPYw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "單價跌量能衝坪數放大高雄新屋租市進入盤整"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DYzhFUngxXzZka2tUbDlYZ3VyTFZ0Z1RWenNHM1BlOVRxNFFNVWViaUtQcWFaNTBNRnZhcWc0VTJxM3JFaW5zdWVCRy1aTjdoWlE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "新北預售屋降價了25坪仍比去年同期貴120萬"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE16czNXZVhZQ3Z2YjA1Rk1xNVdLYVZTZkpZeTB5R01yYVhVZkd4T3N2bjBwQUxBMlA3enlndTMtbHY4akZoWXFNdXBDbnJfM3hwQmZiZENkdXB1bWRMNktTMktLWF8wSWlXbHRZ0gFwQVVfeXFMTmJVTlFPNEFLWDlQeVRBUzctTVJiU1dmalVTWnFSdnEyWkpXMmxReWxvcUh4V2RxR1ZKTnN1RFBhc0JCSUxqMXFqOUltSlB3ZUJmWEktamxobk9MOXY1dnRCN0ROVE5JYW1KM05LSl9KZQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "基隆四大施政藍圖出爐捷運一階動工二階接棒實價登錄透露反差訊號"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHZNZTkzV005d0w1VVBLWWlTMFRlWE56REhaSVFXc0tUSDlJU0hqSW54WUs4REpjSTJxbm9HX2JzbUxSUmFzOWpVTDdtMEVSdU45UlNRbm5CT2hTYjh5eVZoUUJwc1NpX2V6QmNvVldCZ044ZEdBR1NmQTR0aG9QNGI0amM0UnVP?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "買預售屋前必看2026六都解約熱區大盤點購屋族留意交屋資金缺口生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcE9wakFuZEZMSHB0a21yMVNJNlhsZmdZcVJfM3FvQjR4eXp1WlctQ1R3RE5MZi0xVG9mTGM5aHhiUjJZU0tXU2tRR28zSjBlemlEZUhnYndFNGczdVdJY193LXBnM09qZWNXanV2Sl9pSWVMMmpNTngwRXpCQ2NLRy1WbEFtVWdxa1pLMjVia2pKVld1S0V5U09n?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "淡水林口預售屋待售量是否值得關注"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUkd1M3lsZzRfWUpCSjczQVhVNkxJbVZpRmRFbGxrdDJUeFRTMVRVTnhDMEFDQ1YxaEcwUkFrUGtLLUtrZkpweWF0bHpFV0g1Y0pmNjRsRUQxLWd60gFiQVVfeXFMTVA1SGZIOEhaU2ZsMTF2TlFaMHQyRm1nZmJQRXBJbTI3ajVPSlFHSm14cC1uZW42Z05Jc2FaMHFJc2ltQmRnVWRwek44a3puUzdJTFhTclpDWE5rb2o2X1Y5a3c?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "預售量暴跌72慘遭膝蓋斬專家估2027全面下跌3指數戳破房市假象"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45NjlSVXN6S3ByZHJlWkY1Q1VxY3pEZHc3cUVSYUhsbE1KYmtMYjREbFNpUTB2aUNNTFFxQkJrSVBYWDdxOTYtQ3NTcFplVHd4RzdNVzlNbzg2Q1pEREtUN2lTd1U?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "大同拚地產3大同手握40萬坪土地430億住宅案2027年迎收成"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3bUg0ZkthMk5CYnpQeW1neGFIc1VPYU9KNGVQYU02Nk5seHFoN1ZHS2JERExBVUlpNE5lLVk4MG96cjNiM3NianUwbGtGV3lIZFFwOHFkWVMwVmViOHBkZU9lTnZzOFBuUUxz0gFwQVVfeXFMUE5jVk94NG90M3hyN0Z5VFZkT2VIY1QxRmRaZEtZVzBRQ3NOV1g3UlZfbDI5aDZBa1duZEtxZ1MzenYtWjNla2RYU3o1N2JiaG8tTHhUYmNCcmNuRHY1QllCMHhOWkhZaWRoc3dVNlFqeQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "徹底擺脫惡質建商爛尾樓民眾以這指標選優質建案已行之有年"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkV1hsb25IeVZndlhaRmVfUkNya1VVVnk1S09tMEFPdEJmZzJqam1aSUxkVjNXa251UUs4V3M4UGRqOWxRZVowdG1ud0xjcWt1VG1RclQyemlJbVRPWWYtZkM4NXp5OGh2YVRDNVF2MlA2cTZmWWV6STdSdWo0cms?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "央行鬆綁百億建案來了台北101賈永婕老公也推一案區域觀測站"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xQUZwR0cxVl80UVNtcDYwZnI5MlVYV1ZfWFIxVGtKak5fR3hFUjQ2c1k2NXhTQTJDWUhDbWJZWjA2bFdJZTFzNUI0c3NGSWlTZU9SWm8xM0U5MGRNN2Jmek50d0Y4NksySHNYT09B?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台北下雪了文山街頭驚現泡沫大軍竟是建案出包社會"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91S18yTVJRX3BRVGl3Um1KR2VxdzJPUW1xZVNENjZieV9iVDRFczBEWTRJUXhJOXdaRktIa21XWE9KbWNOWWk1VHNRaUhnQ3JtOXc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "以為沒收到紅單就不用繳新北裁決處解析交通罰單送達規定"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DN0Rvek1icmN6MkNkVnk2aGZ1dTBwU25MUWwwX2g1RFN3dkRwdC15UnNHRlNMdU94UllMV2JyMUY3azhBMW84V1NJb0JCa0Zh?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "車不是我的還要繳罰單女苦主打贏民事官司仍遭開罰行政法院判撤單法律前線社會"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWnN6OEtDcWthZFpRT0NLWjFuWFdXVWFpN1JUaVF2WHo1SzE3b2FncE1BR2lXNWhxc1pxRE5zSDEzdTVPdzRLTWk3eFNCdkgwSnc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "中信房屋12月不動產交易全台交易量相較於上月減少18"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UMm1PVmhfbWgzbXRaX3ltZWhuRjhkRk9vN1ZKVC1PSFl6Z3BWZl90RmxNWEh5QzdtNXoyb09BU09vZXhqZGtrUU5BTFZJenFha3Y1WG9FN2FYd0FSZWFTdGdRbkw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "大同拚地產1林崑海兩子進駐大同開發張榮華添新戰力"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWNXb3RDdi1GZFJBelZLbndPTFRnZmx2N2ZpM2JtVTVxamVpOFpQbGttQ1RyaU5VQ2F5dTVfNHcyM21QQWxXbW5Tc0lfcDhIaXBuUHEzTURnY19KeUlvTFBjZmlyTjVHazZrLXhpTEpyZ18yb1JEV2FXYnU0TktVZWxqekN4Wi1a?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "爸媽說房子以後留給你不代表一定能全部拿到房產繼承三大法律重點生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OS3lfSTVsVXllaXd4dHZEbE0yR1pzTXNNMGVvOTdiV09wc2FabkxfM0RXaGNoZDlUY0NKaW1nN1hndTlTeTZZYXl3SVhqa1hpanpzdkswR284RWx6WFc5OVE0WUc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "大同拚地產2從85大樓到水泥廠揭三立家族地產版圖"
+  },
+  "https://news.google.com/rss/articles/CBMijwNBVV95cUxOcGdob1J4ZVBQSFpLbVl2R3ZpVGlNZFpUYUM2S1E4S0R3RW5jSHlxRGxyb0NKSUJMYU84ZHM1RlREeDBwRnhieDloT2xHZVl3RXdWZ05qN3NzVlJaZFRGZXR3ODNic2FuQ0hsM2VaQ2Q4d2JmRDNULXJUelhNSkFHbzNYang4S3BvenNESWV1NzYtTWNPbENyZnNic0drNUducDVPNG1ObjFqZTlCNTVwdkhtSUtHV0o4bmFoaEY0VFQzTTAxdThpd09RVkhhQm5GY2c2MlpXUjl5UzNYeEUxR1BrbXRJN3Qwa1hsdXhwX29OemM1THBUSzF4SWxvYktNZHZaZnBoOXBVTS1JMHgzeGRpbWxDcTNrM3lvbXNFRjZUVTNQOTlFdHN0RmQ1R05Yczd0TDVQWThybHByRV94dGFCSnR5eG15MVNFM0lPVWZ6bDlRVXNIRmhBX21tUXowSFVYN1dPblJTMExtTl82R3c1YU9RSV9EY2dxTVZ5Rjg4MkRKbkhEYnNJRGRRWGs?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "旗下加盟四品牌單店平均業績年增8永慶房產集團逆風見實力"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVV94UmwxOUxma2xfOXhvNTFEZl8zMm51c3puNjJIQ0dQdVhjcmI5SFVnM1Zhd3lQRFpYV3dpVEhvd3NsRVNpeVZFbnpWZkx0R1pQcnEtRUFZSTNscUFrNzVOWVJKZWlqR2lxY0l6YXc4SEFxY3gtT0piTUZYU2VtYkdEbVdYN3Ns?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房屋收回還收到公益出租人通知專家拆解通報程序租約消滅稅籍確認冒用處理一次看生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenZRUXRtbnNPSEdhTEhfVkhfamNBRjVzY3NKOWZJcTg1elJraUwxZE1ZdWN3VE5ra3NRNXFrMFNDZXdIRDJYckZ0YWdJWTRINTVXU2U3UC03UDBwSlJuTGVqV2hzczhFUU1yWXpnQnVCZ2dLT3JhanJRcFlDbVV3SWt3dkFubHBH?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "買房簽約屋主沒到場親友拿委託書代簽付訂金前先確認四項授權內容生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MeUllVWV3SU5vNGt2R2JYY0J5TjZMSlpNSzM1UTF1Skc0VkRNQmYwNUNndnQzVVNhZ1NZZVNBck5UeWhsWHA1d1RYS0ZSenV0MW13YUx1MzlmaTlPbWZHcmMwTUJWU3pPalBQTTlB?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "假投資真吸血不動產二胎抵押借千萬實拿百萬警破一條龍犯罪鏈"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kRkdKQjN5X1NrNmgxVTVtTW9qUHdwOEF2WWRJdVM0QUFkOUR1YTFMeUk0NEF5MmRkNm5vX2lUd3k2LWlINS1fLVh2T3h5SWt2VFBKQ1JhSFJVRlo0Zlc4?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "土方新制將滿一年非法棄置案降至80件2027年中央地方線上勾稽"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjJQZU1hTHZDSTRfUzBkUkhvSlpNYUloc2JVMjJHRUNROVVjeTNqOGFVYmJWdTRlQ082UWFQNW9xa3ZiSG1ITzBiV1hvZTRleG1VTFVSOWpXZU5PUjNVRGtYWGlGYjVEbUlYSGdXa0dQdC10QVpxODdjRnJvZk9pd0ZJcThDcEox?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "農地不種田卻開超商全台702家違規門市列管國土署加強土地使用管理生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qVV9odTB6aXVXakh1b0tzU21Bc2hmVi03bGJic1lEZDFyY1Z3QW8yUE9QdXRFSmxhcnVNRjFLREpvd3NDbTVDVldSMDBJSWvSAU5BVV95cUxOZld3TlFuWWN1dGFVeFFjQk8wbUd1eDZ6aWg5bXFJWUs0ZjY4WkFMT04zOUtTaHJrc2dQLXpTdTFXaWlfWTl4Q2NsVGc1M3c?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "推案量暴跌4675台中建商射三箭土地營造利潤全降"
+  },
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0eElJU0VXUFdvMFU1dDdCZENUTm9DTUVKVzg0WkpCaDlOMzVSajFYRXdlUXpUQjM1V2hBQ2ZGTFNGZTRKTlhjZzFB0gFfQVVfeXFMT0lJWGpHeEpGQUFRV3BlVHNNb3lpYXJXaHltSjdfMXJudG5NRlc2UGpoY1dJUEhEXzR4R2FsVC05SWQ4ZHpIWVowZDlZQ2NVWWIzRzAtN1dyZndNQl9CRzQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "大港開唱卡司出爐大港土地婆第16度參加網紅江老師首度加入飆唱"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3RMdXl6a01TaUUwdmV1OF9WVmpnX2xtNElhckd0Y3hKVVBwTW1OaDNwQ2liYkZZZmJjRUREeW9zcXRRVEVGV0JxSTU5bm9fZ2VNT25ldER0S3lrYXhQQXF2Wkh2eVVhTlg4eFJUcGVMcHR1YUtLZVhhU3ZRbFQ0d2JvM055ZDV4?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "夫妻贈與土地可申請不課徵土地增值稅日後出售仍須計算原始漲價利益生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUWRkYzFlNnBtUFByTGlRRkU1aEJhejVIc3IwQ1dqbWxiNG9NZk81U1hXU2YtZVRaMU82WkRadVhsdWZxQ2ttNFlNWVNiSVBn0gFWQVVfeXFMT2NYNEZnaTFrd1o5ZUpLalNFX0xhX2xFWnJlMU9tNGZ2NmIzNnZPZG9pZ0VDXzY2WTAxSmtTVGM4M0tOdDhBbmM1YWUwUUxOa3dmWVg3OWc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "新竹移工喝酒聊家鄉土地竟釀命案變賣越南房車賠償獲家屬原諒判14年"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZcjBQSEZqT0pkUUhNQVZhYVBkOXJETVdDY0Vjc1ptcFBrX1BRMXdfWHE5OUl1UkRWbGY4ZzA3dUlfUmM1MDQ5d3pPTjZJYXpGSkE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "彰化34標祭祀公業土地公告標售最低131萬元明年3月22日開標"
+  },
+  "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNVW00WG5odE1PM25udGp5WW1sVDU4MzhGWHgxMUJ6Y1lxX20tb0NxQ01WTVRQRUtQMWpWYktqMHBSTUZCVXhNQUhvWi1Xb1VPeXRHR2w0NXlaZWJleWpZeFJhUF9EWDAwWXE2NlA1Mi1ienFLWXp1SXo1eWpld0pDUUxjNUtOWXRXU05SWTQtMGxxTFp3eHhwNUNzZElmVVcxMGR6SFBUMmhqLV8yVDlfSnFDOWVlRndEUl95aEhwcVR4M3pObkxIelRtTDljMFpTY3VaZFU2VUd3bFM3dVY1bkxwazhHMWE2NEVTckhIMm50bEpxVm1pSWlqZlpONERZMW5YU3UxRzZpS2p4MFZ2ZjVsdTNWTUZmVW5OTGd6b1FReXJkVXRob29hUEZtZjlDcHpmbkhlMVVzVWlCVUVQZF83NmdYQnJDTjAxdVF0N2ZqRS1vbW03UldPYThjV0FqeHloZ19pNzNEWjZ4aDl6QUpR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "泡麵土地公捐贈在地員警防彈背心守護地方也守護警員"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZaTBoSWp1MmlTeFN3OUtiV0JoRko3MXRfZjdtZDFYeU5RQXZsdnFuSUtXb19weFV2eTV3THdDVnhEamRJOWxBNmtoUHZ0RlVkUEpBc1hTOTJ6aXN1dkZKblJKSDRiQdIBa0FVX3lxTE81TzV5UDdiWVhCSXh1RkVseVpwMjcwdVFzcHFWY0x1Y1VIVEVDcVNQS0VqWlRBV0VvbTljNjE1ZmlJTjZoM3g2ajIzcFBUd1BDRk1NSUx2eE9MbHNaOWhBbm9LekZRUGRxTk1n?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "川普頻行使否決權原住民土地權益與科州水利工程受衝擊"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oenplMDJ0aEgzc2g1enV3QjdJa1RVUGlWajlyY2VRSDFIMUp0OWNrVmdqeUs5Rm1pNmZrUHRPWDcwaFlxVl80aFFhQjVMSnY5?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "屏東縣府1月標售6筆土地長治400坪商業地底價破億"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJZ0VYdnU0OWlraE1iZDluWi1lZzhDWHFpNEloLXNnSHEyeVB4RGFXNEZrWUQzNFNrRkN4eUg0U1haaUpkZGhaWmJpdkVFeUMxTjJmQ20yMEhVTjZXdTk40gFkQVVfeXFMTTNTM05oT0Y5Y09QZExTa0IwNWp1Z0JVTEFybXM2STVYRFJoVjVUTTJZUVA5WGxIOU9kMUVwa1dCS1kwQmRnMmY2Z215VTdoXzV1WlhZQWlqc0kyejJlZ2pmYjBZZg?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "屏縣標售5筆縣有非公用土地縣府歡迎民眾踴躍投標"
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3alBKRDdvZDY0cktzSEZuTGo4dGV6a01KNks1YWtBWDhHN0EwSngyRjdLWkNvMVB2T1JTNDR1Q0R0aTBSZTdCd3lxMkNDX19wUldPNWIwY3JQT2p5dnF6XzZ3?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "大港土地婆是她第16度參讚黃奇斌尬上金曲歌王"
+  },
+  "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNWTA0cGx0ckU2dURBSjM1ZmtoRlFodC05b2NKejNnWGJHV3NiZWxrYUprZnFHRHBjc2p1NHpONHFESVp1em85UjRZREpaV1E4TEdrUjdMRGE0TER6eEgtTnJPbUdZSGJZeFJqMDVKaFBOV0JUNnR2NzluT1BBZFlmeG9pSmpkMVQwQmxwNXlnN2IxSFd1bndwTkh0N0VjRTkyeS1rTTNoTXlZV1pzYS00bjFqNE9tQmFfdkFqQldvNTcyS3k2UnJjUjNPbm1oZ2lZSUhHTURlSXdVUldPQktYNHd0RC1sSkpXYmQ1XzZhU1hHSk5CYzB6SDRsZS1DOXZ2Wmk3WmV3SWw2Wjg3VWVFWDA0WWZVdUFuTUVBekxRSmZRQWFVTVdRTmJmclFOWkgtZXZRSG9tSDl4cWJIOXM1WGgtWVlud0hydGxLek83M3A3QldUVWdxR3V3?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "桃園航空城公司董總現勘亞矽創加速整體開發招商"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUllac0hxd2JuVnM3MGxDRFhUWXJmS2g1bmdpWERhZmRlU3BnOHhvalBpYU5Rb0lxcDNWRjRhUXhfckQ3SXAzVmhrWld0S0RW?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "高雄澄清湖周邊透天宛如廢墟建商遭追債4470萬進法拍"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94WVlDenM1OHdQNWc2RW0wWThrMDNaSDVGeS1qSW9hZjhvT01qOWpxbGVQQmNRUDhCcUxMeFlINUlWekh5SUdEYzBZX0dfUQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "702家超商偷蓋在農地424間重罰17家送辦恐爆遷移潮"
+  },
+  "https://news.google.com/rss/articles/CBMivgNBVV95cUxNemloT2dqQk5TM05iZFdJZkVPazFGLWVqVEw2NTNGdnBoUXNzMkRydVZfUTZpWmlMMEw4bHFmZ05sV21kWlZmWUsxRzJyVTdMazNOekVjVU52anU1bjVNajE3MEpGSDI5SjJKaDhMRVA0d3U0dFVjZEpqc3ZMSXU3emZqZ1d3TWtPSWRWTUg5b2xIMzRGbENERUQ4cHVSOTNSd2dRSndLaXpubFFfZHZ0azZtU29IVURTMTFFbXlFSkozZC0yd3J4YmlOTHhrT09kTm1haXdHeENlR0sxQUVXOEpwRmVGQVVWaGttcjR6TFk4V0k0azhmeHJfNGNnR1diUGJ6d3d3ekE1ekt4SDRhUmN1d29pVy1SZ05YSUhPV1lNeWpCc3pNRzVBS0dFNE95dzBoVHZMbWVmNXdkVThvVl9VVlZRYlFFTjZzMk5IeDB2elRiX2tPaDFabWNTN3RINjFNUUVoMERxcU9UamRZZXpIZ29YOTFwVlBaNncxUTJoSW9CWC1jU1BCSzVVWVBZX2dlbXgxN2JiUUVyQ1pJcjdaT2IxeEw1bTdLQm1pdkVDcXhfWDdsYnE0TmFBUQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "中寮石龍宮泡麵土地公捐贈中寮所防彈衣襯套及抗彈板提升執勤安全"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE52ekh5NWxYQnVGeW1IZG9SUGtSSy1fdGJGLUZxWGZMS0JhYm9qZmdZVlNsZHNzYndGRk9Eeng3WWMxX1c5bnRtMVd4SExxYVpRNWpvOWJqRHVid01JQzNjeks5NmNGeWZLV2Nn0gFwQVVfeXFMTWlBVW9LbEZiNEtlaXpnT3Z5aUl6eTFMNkE0a2VTb0tqLUswcVRUdTJQLWhFSXNYVTFXU0tKcGJyTXpZdm5RQ0FEeWZydlo5eTc3VlgwVTBkdDJfMmdPMDVqbGxXYzZOZEIxUjRWbmlfNQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "板橋新莊3處重劃區公告完成商家租約別亂續最晚搬遷期限曝光"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaURaQkFsYUlleFEwemo5ekVLdXBRQ2xEdkg3bXI2TlVxZmc2MlhBUFF3djNMbDV2WlBWeGZPYWJuNVFTMmR3czlWNHdZb2k0eGc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台中北屯交通再升級斥資194億元開闢梅川東路預計2027年8月完工"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lOHZLZ1RldE0xaE9Wb2ZYRTlNamh6UDhBcXZQZEVEeHFUOG1XYmZ0REZ0MXBfNDBJUDlQQUpta3lYUUtPUkxPdjREVjZKYVNNMVBfd1VELXR0LWF1UjB6X2ZabnXSAWpBVV95cUxPNDk1dHo0b2gxb1Y4WWQ4YmlGTVpjMWJ2Z2hLbm14eDlXWGlHaC1fQVphVU52U2hoTjFNYUhuNkdJR3dzSklfTGdJUkViZVk2NkdOVEluZDNqdG9pRGVFQWU3UkV0alNYbGxn?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "土壤水質作物一起驗南投縣替農地建起同步防護網"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zNHYwb0xvOEdNQ0VIb2IwU2xGMXQwOEt1V2RXbFFqUkNaOWNjZ3FSRFNQVTFBSnFiYWNBeE4xeHVfWkdnZEVaLU84ZHNvclQyeXJ2djZibGV2TGxXbkhfTkNBWjVaQUk3WUNIQlBYYmU1Mmp3RmpmMtIBX0FVX3lxTE0wZ0VpUFFjNk9YdVlYR09rNTJMd0N0WGZ4UEw0ajRaM3R0UlBYM0s3Mnp2a21jN0RnaGRlTzZBWUFVQ0JhTFRVSXo5X1lwY3lHeHM1Y2hiOUxVQmhFSXNB?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "包租公年收租330萬卻欠稅不繳稅務局從房客下手追回67萬"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVQtVDRUUDVXVFpyZDVIT1RjeWVuVmduVzBCa082V2V5Y3o3UWczRm04bFBjODhaS3oxajJNQ1B0TzFkNUZKQ2h0c0RnQVZ6Mk9ONzJPLU9VS2VjSTVqeU9PdTdaMnYycHFUN1htSDI1akpvNDBIM1JmN0RaT05iSUxDVzJ6ZVVnaEhsRg?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "他益信託房屋稅放寬符合條件可享自住優惠每年3月22日前可提出申請"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNcGcydm1YdkNBS2ZGTkZKMFZiQ3p5UGlYTzg0YXV0RzBzMU94QlZFTzVURExfWU81MEsxSXhPMmo0bF9qZjdPS0lia3hpT1E5?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "老屋免繳房屋稅就免設籍未來賣地恐錯失優惠土增稅差很大"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lZndvVzl4djF5MnZQUVQ1UmVqTkI1MVk3WmxqamN0bURxaFBLWFM5Z0pUNjl5bFA2WURHbnFybG95SmVoZlZqcWVKbUdJa1BYbEhESXVTaldUUnoyNTdlTXQybGhjbC1lWkxr0gFwQVVfeXFMT3FMTWtFWC15NUYxNk1Va2d2dV9rY1ZIb2twSl93Tks1bGdnZlctS3lTOHh1b1dLXzZFRUE1WkhFczVtQzBXaXg5Y3N4OWdwcWN1TU9fclpzS2EzbV9uRXRoY3pOT0xGRzVfY2VLUEhldw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "都更房屋拆除即停徵房屋稅地主未完成點交訴願遭駁回"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZThvaWg5eHdXbWhtWXNLd1hJRl9PWDRFeERKSkxFYm5EMTkxRXZkc1B0TzExQ01rOVV1cHotc3pLUUhFd2hZNlBvLURjS2Q0Tm43QVQ5eC1HVE9YazlwQlNsYXFMMnp4VjlaY2hqdUViVjlIMXpuLW1Tb0k3OWM3bG5yenRINzU3?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "租屋兼做網拍房東的房屋稅不一定會增加營業登記囤貨及實際使用方式是關鍵生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yUmdtVE1LTFpqMzNyamF3TnNaT2ZXbDVNSDhsY0FpbV9HcjU0akxLcDdJUGQwZWRUUlNlUmxRZmpRTl9NRzd4ZzR3UFBDNGMtb1E?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "花蓮頂樓加蓋鐵皮屋須申報房屋稅籍未申報漏稅最高罰二倍"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oRVFTSlRPekJKY2Z6elNMM1BMRWh1cHVGU1BXWkROSWNtMkFTSVhaZV9qQWh6SFNSQkN1VXFkMWdQbHJ5YXFFZW90QnVJU2ZFbkFTNHNpaUdZNmdHOERwREx1Mi1Ic2hxWmJr0gFwQVVfeXFMTTJac2N1TmJmb041UWVzbl93U1FUU3NoYUVvc1dYUVctUVpwVEtIMGs2VWZnSUY3b2xxZi1wbmVoaDM5OHQtakFTNEJ3VnpKaE1uYkVwTVZCRVRnQm9LU1F1X1hIZGp0dU94LUxoTU54VQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "自建房屋蓋一半起造人改成子女贈與契稅要繳嗎稅務局揭判斷關鍵"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12cENBdzJsQkM0cmdncXRBc2JneHZ4aXB1Y2s2SlhHM2Z4ZmpNT1ExZnRhdTB4Ni1qekFBdC1fVTlRbHF2V3BoMnVoWVg1SGwx?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "繼承自住屋重新辦優稅稅務法務產經"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE51dk1KNXhvNU11TlRVZDhwUXI2QXJGWlAya3A2NnMwZ2JVN2FBS2NPRy1wU0lTU09RamFFdGNOODFTUjdTZVFjRzFrbWRKcEkyUEtBRW01RF9GRXJhOERLeVg5a2ZRVFpyUG130gFwQVVfeXFMTmNfLVlZWFN4N1ZxSFRsbzNiaWNBOGVjZERucm9RYkpKRGd4dVdXVTJFa25INC1HUVNkYTMzUS1waGtIQ0JId0d3RjRfbElmOTZDbkJ4eVJmd3g4RzZMRnY4enpLX0pyVmlkc3h5SGJHUA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "租金補貼新制加碼真香兩大族群恐受害專家提醒留意申請限制"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE53QnJlc3NxYVhkVDZVQlBKZDh2QVJLQmMyUVZySzdnTHdvODQ0cTQ1Zmh3T3phcEU0eG5vVm1vbWlGMlpLQlJRdTQ5aW45QjRWNTlCQU92VXhJM3RGN2hJZllqbXpjQnowNGl30gFwQVVfeXFMTkVfM0NKZnpsbGdidGEyVFpsM0RtY2sxWlI1UEJ3ZFl2WFBKeGdFei11UlFGWUM5bkhfektWbkcwVGRuaEczMUFvMkR2MkhYSV9kdHdfUDUzeUo5bk1UenpvTThLd0NxcnZsTW9UcTFucg?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "2027租金補貼元旦開跑續約沒搬家也要主動做這事3個月內未補件補助全飛"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mZjc3N0EwODB4U0c3RTRxVzRJUWtVakRzS3FrcEFvT1dXRU94b0VNS1ZKT0pHdmpjMi1qUF9vMUx2OW1FT0lBWXZSY0k3TmFlVlE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "臺北出租房屋租稅優惠專區升級整合ai諮詢租金試算與線上申辦"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NREVhQzRVMklHRkItYjhmNV9UR2tpSGxzeEpxTzh0aldPa2tGSTdXTDBnOUo2dWc5NWdYOE9YZEtaanVxSUd4azRkUERqYnlI?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "把房登記小孩名下省過戶費以為聰明操作漏做1件事恐罰3倍"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFY3YW5RMHl6bWUzN0dQQmhnOHBqb0s3b21ySkNZQk1FdUhkV1JFQm9OOUtlb2NUVXFQb3cwa19XS19UR2I5M3VfV0I4TGxDaXpnbkctYXpZRktyaGJFbHNKaXYyaWYtdVBnZzZFczdoSHdMSHNIb2VHTEFPY0pHZtIBX0FVX3lxTFBMMlNTVzNuSkZNRnJUci1YdkQybmYxV1ZlbFBxLXZqZnMzbklUSEVCX0R5QTF0eks3RzRuRTQ0XzJTTHI1VU5rSVNHb2tNczFhUTZ2RVVQTDVNemxFUDZZ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "減稅利多財部明年遺產稅免稅額升至1492萬元"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aSUJnVHdEdGhWOW9IbkZQandFWlFGOGRsUWowWElKSlVfMC0zbTRPdFdmMlNscWxjNEtiN0g2Rl9kR2kxdG1PM0VMVUdPMEtxcEV6YktOaXRDZENneWluaFZxaDJkMF9kajJJ0gFwQVVfeXFMTmRyOE96Vi0wMXRndlF0eWE1Q3R5eHNpVjFOR01nVmpMaFdWRF85c3plQ3l2MVZIVV9nZEd5cUxGX1JFMXhGQ1NBQWdMZWNLUmR1YlZ1ZWo2NW1seV82OXpsZUxpZWxKM3YzSC1NOXBzaw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "今年贈與免稅額用完了嗎會計師教三招最高免稅移轉2468萬元"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OOVhZV2dBUlBsUm1JcmRGYXQ1TElob3VjTjdKRDFmSVpvcWFGYW1oWlBianFMekYzeGRJQ0pzYU9OWGw1ODduY2VzMFJMS09r?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "放棄繼承就能讓孫子拿遺產99歲嬤2億日圓差點落入親戚手中奇聞不要看全球"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE92VW1DNVc2bUNUaTg4cjRyYVZRU28yZ01EckExV2RKR1ZMbnNrcDN5Q1dDc0Vncm9ON29TWlFFSjlNeVk2VEhxSmtPMm1vdXNlZnlJU0V6U1ZBUlBKTV9jYWdvcXNTZTFCNmVDeGtnVHFGankyaklaZk5TQdIBYkFVX3lxTE1nUnkycU1vTXgtN0t5T3FvU05zT29qbE1KQzVFdFFWM0R4MHhPSkhoejMwVUItMDE2cU5FbEpLbTNZaWx5c3JjeFR6Qzd3TVhNdjRGS0VSR3d0TzZJNEo5TmNR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "寬限期結束月還6萬男友新青安買房月賺月還她猶豫喊分手"
+  },
+  "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdk5md21XZFV3d2pMZWxOUnRrckk2RVpvcnZjTWI0Y0F2YTNUM2xjSGxCUnE3TkZBUG1saTFvMUNhLWZ0ckxXMHBFSXU0SDF3RzRnb2VTSG9uajZZZDA1UzViLUh6emlZMXBmeFc2VjBzY1Rmdm5IcXFaTmVheDAtWGJkZEhyTm9YaWhZbF9lRW5pNjhLMVZNd1VGcDFMT1RqUjE4V0ZZY0xja1pSVXo5alFDOFVudkcxcmNtREtXOWNBQVloOWo0bnNKcHVDdHZMNlNOQ3E4NnBDMFlocl9id0VMOXhDeWJyMFVRTFhoUTFaanB6MzhBZ3lVX1Y4dVZhbzhIOW9zRQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "高市社會住宅與社區長照添新據點"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2N1ZzcmRtUkxmYmkzMjRTZS0xZDVsS2JidjZyZHhhOGFSMTZ5cF9URUZkc2hRVjFUZXY2RVBfS1pEemFnTmktQUdlTTRWNlRsYldlbTktdHd2LXFROVkw0gFkQVVfeXFMTkdIUUxYV0JQSkdXdUlzVFZWQ240TTloMkRFbVBQTjU5bUJEOGYtVFlMX2tpMDVzY18zRGRjRlh1MEJlbkhlX3BqaG50LWg2dDVxQ1lhTXdWc0xWUVc5N0xwSkdKWg?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "q4中央社宅招租估平均中籤率不到2成"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2hyd0FISWNSX0N6TkVyUE9zZ1IwcnZTa3ZQU0Zzb1lKVzhUY21LS3I5Z0xDQW9TSFNqaW12clBmZjc2LXhtX0ltY042LXdBbHVveExmMnlqWWwtRlBFMFJxQ25obGh3cng2eFpPODNrV0ZqYlZGS2lMU0laX2ROUkMtai1KZTVqZE5CV29R?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "65歲長輩不用賣掉老公寓高齡換居搬進電梯宅第五期租金差額每月最高補助5000元"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXbDVyNkY1QnYyaEgyTVU2OXNoenZoOGtyWm16TWVuMkhPYzM4aVhKNkhlUF9fVlJmaGhQLW54Y09DNkdSZzZMUWY0NDFNYURK0gFWQVVfeXFMUEtENFBlU1RGLWxQR2lrNmdLSW5kUWU0OFZKS0JMZm9VVG5sUVFNdDJXVVhWdTJ2YWVqR1IxVWRWcFIyLURoNDh4a1Y1M19QdzdJYTlzZmc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "社宅湧入逾8千件申請超夯板橋中和兩案最難搶"
+  },
+  "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRlFucnVfcHNkSG96bFFPSUFBTUkzUk93Y2RDdHIxS2djM2ExOVdxaGRRVjRBbkYwVV8zVHRVYWhIVHZUN1EtUElodC0wM2RQRWYtY2VDS0piai1nTXlMVW1tcFVzUUlRLV93Z05DZll5T3FhVHBsR3kwOWczLWowa3FpcV9VSTZENFBBa1pfbzBxTUN0bk53bWR3bU9PbjRld3JhRG5yeU5OcFRPcEI2MVZMelVoazlkUUQyUzlDcEh3QjlHTzBKTjJOZ1JZRnhmc2ktakFRdmwyVmJwNXlnak1Hc3dnc1Z1MWF0LXRISnRWbzhDeWgzSnpJT2pYaXJiMmVBcXZKSGN6bF9SbkdVR2xremkwUWFPN2RNOWJoUEtNb2hTQzk5NVNVWHh0M3JTMTQ2OXp2bWo2YWUwWkNCNkN3Z3NBWHYyVjRmSXdqVHNGM01ULVFXVmktVkplUkFYcGNmcWlrQUVUOF9xYXZOWUdVLTc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "審計部賴清德興建13萬戶社宅政見114年僅蓋3千戶6年來最低"
+  },
+  "https://news.google.com/rss/articles/CBMihwNBVV95cUxOeGNzUGI1S3BYLXdTaU1tMG1ta09rbDFZVXFUbWZ4X2Y1MkVTWTlzaHJ3d1lQMXZlejFqSnAycWcwMUZqUk1wSU1RRmlHb3IxeDBXWktYeHVvOXU2RjdsNk9mdWhiaTBwNnVtRm94ZHlQRDBBeU5qd2FaZkotWDlOcUR2b1BJZkRqSFhDZ1g4M1hhR0hGVUVTZVF2SENLZkNON2Q4d2R2c1c4QzhqU1VfZkloazh6TFVJRXFXcHlmVl85WXdzdlp2RDlrb1BDeVQ0bG5MSldWOUhONXhBNTVfSzJiWXlvdVF4WjJKSm5MNjRtSzg5VjNVaWpyUkpiTzQ2SW9VTDNDQ1BjbG16OHRkdkktZTdTOTkycUxOSnp0Y1F6bHZISmRXeXFXNGRsbUVfSlJjaWpkeDI1dVZ5V3QzTmxZelNZQ3o4S25ld1JGNzlLRVpBb3RqRXdEZHFDVUVVamF1WDZLTFR5azJDbklzSmdtMUJDQy1SWl9RMkhfN3ZKcjhCZHpZ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "跨年前政府發錢了7筆錢今入帳一次領逾10萬租金補貼也提前發"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81UVFJTjJqQVM1eElzZThyZ3l1NkNhZksyZV9zWmdNalNySFl1VjdaNWszNWhUUVQ5aXhrcjctMUhDYkZCMG1TX3VUSDluQWNjUVE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "戶頭有100萬還能領租補有股票也不一定出局"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jajljc0JpX1hNaGhsOGhhX28yZl96bHRQaU1QODViZGhFRUNLTGYwR3p6RHBpM09HQTU0b0lISEJXY1YzZFpEUWZnekhMbl9xQkE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "租哥哥的房子能領租補爸媽當房東就不行"
+  },
+  "https://news.google.com/rss/articles/CBMipAJBVV95cUxOall4Y0FYWm1BRWlneVpBZ3NpaFFwaS05dUtCVHR1UGN5Q2pMWkhfZ09CYi1lWHN2XzNPYVpQcXQwak5iX0FXeWNQSk9vdGJmdUZKMmc2Zk1RYnFsU0RRd0FtVTRJRG5Zc0VkdUIyek95TkdhUzd4eVpNVDRkM3NjVU1kbXBhdFFfYmZxQXc4cWNBR3RKTDhlSXdPZUdpSTJka0RSaDhJWER1MnQ1dWhOWk45NnZKdk1UMkh1LTJ0QlRsamVZOG5pTDBFN0tpRUp5T1EwQUl5SzhvMjJDbjFvOEF1WWgwMnBJVFh0WHBTZmlscGt6UjdiZXdNY1pkQnJjZG94bjVhbmdBZjN1OVZiZnotTk50MkJMN2c5bTctZS1ha2N6?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "青安房貸利率調升至19購屋留意還款能力"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZm0wbjdqWDR5SlR1VVlDdkkwUmtEZDNfMzgwTUdMOTdiTVFOamw0UjBiRWpmTVE5MWRQX2dIWWVZNENTbUMtN3N3bDVvQk9H?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "建商撐不住了台中爆低於行情1成求成交砍價真相曝光"
+  },
+  "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOT0MzWUJ5M0FoWUJmc19ucXpMNGhGNG5NUEhVMS16cUhlRTMyQ05uYmZFWkpmdFN5T3FYRF81bk5nUWZVa25BVjFjdk9zQmZGeXd1OXNJRFd0U1AyUGs1RzhPRk5JdFdEeXA2MWZwRjlKUm83SUtvVldoUlpQd21HQmxkNS15TnNHT2RpNkpCZjF0b1BzNmF5ck1xQ3JpU1R4M3c0ZHJxc0lOckR5MGhoN2J1NWNIcjdkaWx3ZG9PUHpWWGNpZUdoT3pzRlEzSG1leWZVRkpubGNGT2s5dDVJd3lUQmZPNWlaLXhWZU9uSlliMjh3S0FyZ2JSRDREQTBUOE9qaXE1V0V3RS1ZMDZfNXVqMW95QVZXM0NkWjVBUVROTkRiSVk0OEs5NVFqVUJ3OTZVMjBKNXQxYWdsbi1keXhJeFlJb1VsWmMxamN0LTVFbllPTlFqRDVJQXlqRjdGWC02TUlnYmhJd3MtYl91SDloQzBtZw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "獨家租屋月燒10萬度日33歲ytr新婚當爸拒買房關鍵主因曝光"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KaTBSakU5RVhmTlZ4S1hyUlhEODU1UHpEbF83TU9OZm9ENFR5b1FEWU4zYzFRamhjbmt4cUlGSTMwVG42T1NzRXByekVBZ9IBX0FVX3lxTFA0VlRib3RDN1diZVZFVFE3ZFlaaENVSGNDb3BGTndYbHlUWlNmTkkzbnJ2ZnhBTXNPZEV2X2lHWFNpS1cyNFBWX2JkZTBsOGF2Z1lsOEoySU1Nd2JiT2I4?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "獨家房東點交後突求償租屋族怎自保專家曝自保2原則4步驟"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQmtOcXZnTUVPTFFxdThrWG94NlZJV3Ztd0x2cnFuV2hsTUoyZkI1T1E5b2Y3QXlRMEpSY3lzRW1mcUtsNERsTnhqWS1HMHZ3MmtsVVo1dVk2cGppLXU0?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台北市府租屋大小事yoroomie神隊友歡迎大家來提問"
+  },
+  "https://news.google.com/rss/articles/CBMijgNBVV95cUxPcUh6NTlVNWJBTUJ5VFZxdmwyYlVHaFhKVWF0U2tQd3ZUVlRNaU9NVlB3SGdBOEx6Q09HUmdFN2F4eWs3R1FhR3ByUTJQX0Y2VXVVVzB6ZG5wLVVyV292TXFBcTRkZGVOUXBFaGNRRVFHa0VCT3VMNUxfVXVRM1hlellNbGpmMWpXbzg4YzdOVVVUWjlaRFNVeWdCeU9PYUhyU2VNX2pTNFJzdlgzZ2VCb0lKcnNIcE03T2Jyd0tDQ3pFUjVqdTRtWUdnU3lxdXB6NGlrWXY1b3BoN1E1dlhWLXlfS0FMUVZLakRQekY4aW9MOE9lSTdUQ0Q4NUJxNnZCSHlLMDJqUTRVZnEzQWE3NGtsYlZvRUl1S1IyWDlxZndBM2ZzZm1DUERROUZaZ3ZVQWJpR0JxWHZ5a25jOGNwUUNucHJYa2FZXzRISUVJR3FOZHNrdVU1ZXk0S2lhM0hjOXFtZ01KX3d5bVc2dHRScjAxbFpYUy01QUVjWWZ3amRjUG52bXNQY0I3eThWUQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "關島前處長涉詐租屋補助侵公款下屬判刑主角至今出境未返"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUTXhjdjRKTUlBamhMSnlzT1ZfZWZZZjk5aHZwdVFJNjFsVWR2dVl0ZHJFSFgtMmItSjdvR1R0TDdNSGpFOWdPR3FtbkJwSVN3MTlMMldwdE1UbUsxVERxNWp4MkVNeDk1bVZmTWFR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "護理師抓包尪租屋激戰70次小三懷孕硬拗不知他已婚"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tVm40OWVrczNDeHZMZ0MydjNRTFZNSldtVnJzZ0hJTkVWbjNWWk9RbzJBandKeFNfbUNNakFDdjRDV0ZtS3J5SjRJSy1jZGZV?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "每月4萬多就能租到7棟老屋高雄左營海軍眷村2度招租沒租掉"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tX3Y4QkZ6VmNfZ1k5dFNjTW5SYWVwSHlITFJIMV9oOWxYdXZTcV9lbGFZMWNWSm5wRmJxOTZvZy1aMUd1UFhkY3hiRWhLSUhyZFgwQ1hyYnRLVGFIVUlF?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房客欠租又拒搬怎麼辦專家教房東3招自保千萬別自行換鎖"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xdEJxQTRIdVhMeUk3UzA0bXZvTzRBT2J0aWVHSGttaXdra1lobS1BdWtDVlVHWFN0VmVuR2hyTDBTOTVIb3FCT3ZFSTJnQkFHbXc4cTdCUHhsMDZ50gFiQVVfeXFMTkMxd040bEkxVUVyU1ZuemJ2UDI2cVBBSDdlSWYtN1B0elhSalA4TGZHNWthM2NRY283UUdnb2JPZl9nNWI1Y2pHRElIOHNUNDNfNDFJaUhUOENaZ3d2Zlg4SGc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "台語歌后遭斷崖式離婚突曬沈伯洋求租屋疾呼需要住處"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU0FhNUFjVGFOUGFXR21XZmNjR0xJN3hmN3pxdlo4TE1RWm1Hd200UHpRN1BtSzRQZVdJTHZPZFlQc2dfTDVGZ01LcXh2NzQyLWUtTXhiaVV5elBySklaQ0RYUlhUNGFmUDhscElLbWVLOThyQWp2Q3BtQdIBYkFVX3lxTFBpeEVsT0JFaUloXzUtTzlmSkhJWllwZndmQ1hJbFRFeXBvZ3lGQUMwWFladE1KRDRaQURyMjFtNkExR295VUdyU3ZSSkpkSG5URUpCZ2xEUmZQOEdmNVExRFNR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "現在還能複製長輩買房收租試算大安區老公寓投報僅17每月倒貼43萬"
+  },
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04VkQ3Q3lQaHhjS3hIVHJCTU5QTEtzWTgzOEN4MEdUNEVpa3hFeE9ETF93VXpoblhoUEZRQk9ZbUVJMldBWjhwYk81RmFWaTA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "麥當勞卡位中和百坪大店月租32萬霸氣簽20年"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQ01pRGF1M2d0MUF4dnBfcFZILW5oa1Z3LWRNRGtsNG9CSnYyWjA0Wm9PeUpXazdxdjFSY3h2bE0yd2xTWVc0dFV0M3E3a0dybHFnZ2dNdGNFNHE5ZTAzYldFejZoSnA5cncw0gFwQVVfeXFMUGpLMmJkQVJ2RVJCX2V4VGhoRHI3REpwdHRXZV9iOGNzWXVVWFJIa3gzNl9oV1lFNWtKV1BWTUNrdkN0eWw3Tnp2Rjlqa2NuSlQ2bDJ3aUF4SkczYU5QOVNvY0hnZlRLY2lNeXdlZWVkdQ?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "長輩買房兩頭賺現代人先倒貼時代3紅利消失投報率從8跌到15"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SSktycGFUVjZaTEJfbTAyMDgwTzBKWEtpTmdDeGdlQlRrUGlHeXlCTHlFME1CVUJPeGduUkRRXzhUekRGYmFtcHNxMkNncHdE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "老屋都更拆完遭建商放生信託也擋不住爛尾專家揭制度盲點"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wYWFEREtfSlJmMnc5TDh1VUxUZkRuZHJIWnJ6LU13S3pBWjd1OFRTSVV0cEdYaGRraWY0bXhDZDhFUTh4ZDFDZlRiMmJDQV9EQnYxM1k2NzcxWEk4enpuMVRVd2tDTGF3eFJFWTdjeWVSMVluMUk1OHROdlRVbEk?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "住宅管理費漲幅逾通膨2倍台中品牌建商打響公設效益戰"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tVFlqTVc2cUtraFlEY2hUUm1sQnlYdjM3WnBfcDF5eXl2TWpicnFRNV9jcmFWTklpWWxyNC1tMGpFUVIzb1VTWlJWcVJSS25GNFZNNGl5NVU3T0NXRkpITmR3MjlCSVpnWXJ30gFwQVVfeXFMUFlyc1RzZlpVYkR6M0tRdjl3S2RFdGhfN3Vyc1hyUkVJQ1I0TkFFWk44VzdtakpuOU9OUU1JTHJlRXFxY3RXMG10M182ZjRPeFlWZEk1N1lVRjl1RWtCTXVyTnNJZFNxTG53YzlfZWo4VA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "ai科技業爆發推升用水需求建商搶進再生水市場"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsMl82dDVDMnBfb2R1RFV3RzQ1Q05MY0M4REM3eHI0Y0MySVdual9ub3luZWtjYUpxMDhWVWFnaUl2ZUFZVFZTZTRjY3RKQdIBX0FVX3lxTE1tOGpha3Z3MGxkTU1rOXRnbVZscU5IblVpMzBaUUtFSkNIVnpHcHZMd2VvR0dFT1IzTldqUlRydU9BLU8yWWRTQm9waTFjMGN1TTZwZGh1RlVmdklmbUQ4?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "房市至少再冷2年嘆成本都在漲商總賴正鎰籲政府二疏通三鬆綁"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkZ3M3BDU2Q5V2xrX3BwbmFuNmhNd01uQWRPNzFmLVpiNXBjeWZQVm5Nc0VBX2JLS1VpbVhFRlhQb0N2dWlDekVVM093Vk9WbjhoamNrMWlaUnNVS29PNXlaM3U0UkFkMHBYTG9Kc0p0c2VJZkNaczE1T2NtTWVxeTEtRmN2ZzE0?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "營造業缺工逾46萬人以後蓋房子可能像組裝汽車建築工業化迎來轉型機會生活新聞"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTnJLdUxNb25CMjZJZndudVNQUUwyeV9xWGlSNS1aUlFFdmQ5TmVQRXNPeTVBdTdibEZOZ1NXVXhCVG9CRmJCY1dVZWxVd1V2SHc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "趕上央行大解放北台灣三大指標案生又逢時"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZm9fakQyQXZaMnlZQkFwMldQMHlmSElBaUlKWktfeDk5MUlBRnlwdFM2RHRCUFgzdTI5WFhHRFNBR0tQZDQ3MVEwRXoxcnZOVkNOM21qR3NCNHFiNHQ1NTRLN004ejJqR3dseUtoODBrUzhfLUFXUDRueGwyRWhxbjZOcHhpQmVjdGtSanhZbTVFcTFPQ3g4dkZR?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "買預售屋怎麼避免踩到建商財務出問題的雷"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LcUJJb0FHTG1BQWNMTXdBeFNaUU9YMlZMMmlhVzBLNmZfa1BNQjZ6WmJNTDQydE9yakI4U0pPMzlrTTJfYlJlQXlGWW9ZdktUOWZwQ3d1aGtUV1prM1NDekRnVnhwYTFDdWc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "馬桶大爆噴士林豪宅遭7680公升糞水灌滿屋家具裝潢全毀管線20公尺深處挖出陳年禍首管委會慘了判賠149萬"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pNDNmaDlPRTBLMkl1dlJ5REVFcmN5RDZZWEtodXB2UGhrZXplbkhYdmJac0hkTFc3elJRU251MngwdERBWlRHVzVxaERPWFRLMEl1bWtiSFhYRGMwLXpMaThZMVJvRFpiOGVR0gFwQVVfeXFMT3BZN2FKYWpCVVZIUDQ3Q2pGdlBMOU5sQlJtbHJQUGVtTVZmZUJpUzdSRlFlUjBVVEVzZ1Nxc21YN3dsWE55Njd3Ql9PaHBaQzliR3dVTUZaMnpZdjZmbGl4dmNMUHRLb3JKbHBnQUhZTA?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "買氣觀望破億豪宅3個月成交靠這兩階段ai服務奏效"
+  },
+  "https://news.google.com/rss/articles/CBMilgNBVV95cUxOVDhjUVRaa1lLR1NJbWNqS3ZDeW9teHlpdmpSUE5TV28yanc4eWZjRG5IR1NfVmV2Z2wyamVqYmwyR2lvVTRiSVlOcDJTUlJiNkh2NFhuQ2w0ZlpVRmd6WThWZ3dNcTljM3ZHcVA5bm96NmJRTVNLQi1iR1pDbEtIaGhpeVMwYWt4dmtqdk9DTlVBaUFTVlZVbngwYWN1ZU9LR0N2ZVJ6Z1BTUnFhbHRGb0wzeVJPRzFZdXE1X2Y3VTBFTVpJSmN4UGt6UVJFeXNPc0YyMmhIUmdZaEJjX3d1WDN2ZE9kTVJUQmZrYmRXbENfNnFzcUNRWGxEeUNYZWQ1M1FtMU1kMXNqcF9aVDQ2aWR3YVNjTV9jbTN0Z0N2NkxreGs0UzdTVDFHMk9faUEwYmIxQXVKZWFfX2JidlpFcVZXZW9IdG44c2tjcFhyeEY1M3QwN01OTmpLeERQTEtaU0xhcmJnVGc1MkhIdlAwaV9nRUd4dV93NWRxdTM0aTIyYm1CRllWTHc5aEJna0c1WVFFU2l3?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "你挑房子房子也在挑你ai紅娘牽線北市豪宅近12億成交只花3個月"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tcWtaQlloR0RVTWFXNm5ZQ1lnZGhlcjJtQ1FUNTBjZEo0WUNZSHI5ZjR4U0JRWk9DcERDRGx4aVpnOTJpUlpnbUR5RVViaHhmcWJiWllmR1VwVV85QmNN?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "居家奢華再升級業者引進歐洲頂級家具搶攻豪宅設計市場"
+  },
+  "https://news.google.com/rss/articles/CBMingNBVV95cUxQNkxWREJSY2lKQllyeWlrNGhwenF1UWItMms1aWpzcVZMMy1ZYXdjU2ZQN2dmTGh5LXJiTTF0M3hsZlZ2TWp3M1hOdWlFdTl2Z3E0WFdGUHdJeXFhY2hwVGZIWWI3M1Z2eWdCcEIySkJYT1YyNHc4ZjlPR2Z4R0t5SGpnc0ZHdk1TUlUwWFFoTUFWeFJNTzF1Rkpma3FNekk0MTE1dGlPbDJtNlJicmhTRTZQeV92NDgyWXdCWEV6UGN2cG1zWk9JNVkxRmRUYmVsc0xUc2Mta2hTSGVDanpvb2h0d3FqaUlHWnRNU01FTFkyNFdfMUwtOWJaYzZoRUotS2VXUjhwWFpuTFBqaWdfbTA5M1ZfRC1KU2FYYzFiNWtMWTN4SWk4dS1GWFBEc29zLVRqSE43cUJORHRwUEVSZi1adXNRVl9xR2dPeGF3OFJ0UEctaThtanRLa3E0Rm1BUWxTRmF0SUdNWkdVOUtIQVcydDdSVHRuVUMyTXlPeWVCU3o5M0pjbUVRSUVza3JSNHRoZFhiRjQ1T19ZSWc?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "央行還沒鬆綁就創價雙北7豪宅刷新紀錄南港中古豪宅單價多25萬"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNelo1MldvSkxoaTlvUWtTWmQ3ZXJDemQzLU9nYlRPR3ptdE83T09VRElaNHRHWnhrSXRaLVNjS2JZQzMzd1pHaUh0TjhObFowd2RlRnNKU2pSNmlwdTA3d1Y3ZThwY0UwQ3NJcDgwcUR1cjlDQnBmeXlsNWY2clFWejdodw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "股海獲利轉進高樓層雙北6豪宅鬆綁前創社區新高"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9maDBhaDBTNUZ3NkU1dFB3Z1lOUE1PX1NWaHhKMUxhU0lTNnpFMWVaUFRrcXdjV2kyUndkMDczN1hkMV9UMmFIREJfc2lTV2lZOGxLa1ExRDU3NTZCbjlFMnVhSHo?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "寶佳基金會捐疫苗10週年羅一鈞達成9歲以下零a肝"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xaE5YcVBBWEhTZjlmSHdSLVk0bmF2cFdTSkhUaVhMU3JaT210TUF5NnhzTllHZXhBQUNJYlFnVGFNZU9heHBsTEFjUnVxOGo0elE?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "南大諮輔系周惠君榮獲寶佳教育大愛獎捐款助弱勢學童"
+  },
+  "https://news.google.com/rss/articles/CBMixgJBVV95cUxPeTdaWWZmYURBNlBCWjduRDItdHlldGJyV29sMEk3bWtodnJmVWViMzdjck1BandFNWJtVXpNajFBNXp1ZzdzREJlbkN6bUdLWm90SjZUUEtnS1FWem1BMUlaZjRkcElpN0ExU1I4SmdZbG1ISy16VEJpcmlDV1BBNE1wbjZ1SzdOUU9jb3luUFRVOTNPeTJORTZJS1lUVFhzRWxhNFdrNXV6SlFQYWxOeWNscTg1WUVmX2VxVFpfZjdHbXhQMTI3dnlYRlVrR1JfMFFfN0xUYzFOLXk2Z3hRRmZ4UUczZmtheXZQaHZicGU5czZsUkhqcS1lNkxma3JYd085VFEwR1M3ZDEzZUZ6SWFrLXo0LXNqT3pIc2tERDExZVZYdFYtRUdtdzNyUWRsbndFNXpRWHhpR1VfSk9DaHpmdEp2dw?oc=5": {
+    "date": "2026-12-31",
+    "title_norm": "寶佳基金會捐疫苗傳愛衛福部致贈感謝獎座圖"
   }
 }
